@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-11-28T11:04:54.327446+00:00",
+  "updated_at": "2026-11-28T19:16:16.361418+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,19 +8,18 @@
   ],
   "jobs": [
     {
-      "title": "Senior DevOps Engineer (m/w/d)",
-      "company": "celebrate company GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/celebrate-company-gmbh/remote-senior-devops-engineer-hamburg-216097",
-      "description": "Wir verwandeln bedeutende Momente in wunderschöne Erinnerungen. celebrate ist eine Markengruppe mit der Mission, in ganz Europa schöne Momente in bleibende Erinnerungen zu verwandeln: mit hochwertigen Papierwaren, Fotoprodukten und besonderen Geschenkartikeln. Zur Verstärkung unseres DevOps-Teams suchen wir dich als Senior DevOps Engineer (m/w/d) – zur Übernahme unserer Observability-Plattform und für ein zuverlässiges, kosteneffizientes AWS- und Kubernetes-Setup hinter unseren Shops. Die Rolle ist remote-first in Deutschland, und du berichtest an unseren Head of DevOps innerhalb unserer Tech Foundations Unit. Das jährliche Gehalt für diese P",
-      "posted_at": 1795816282,
+      "title": "Sr Regional Sales Manager, Public Sector (EU)",
+      "company": "Minio",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/minio/remote-sr-regional-sales-manager-public-sector-eu-425971",
+      "description": "<section data-ui=\"job-description\"></section> <section data-ui=\"job-requirements\"> <p>MinIO is the data and memory foundation for enterprise AI. Built for the speed, scale, and economics that AI and analytics demand, AIStor and MemKV unify every layer of the data stack, from agentic and inference context memory to tables and objects across core, edge, and cloud. Trusted by 77% of the Fortune 100, MinIO is redefining how AI factories, intelligent applications, and autonomous agents secure, persist, and unlock the full value of their data.</p> <p>European governments, research institutions, and public bodies are investing in large-scale AI, ana",
+      "posted_at": 1795870523,
       "tags": [
-        "DevOps",
-        "Remote"
+        "Sales - Global Enterprise"
       ],
       "experience": "Check listing",
-      "score": 33,
-      "match_reason": "Relevant keywords: aws, devops",
+      "score": 48,
+      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
