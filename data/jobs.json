@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-11-29T17:16:50.054474+00:00",
+  "updated_at": "2026-11-29T23:28:26.670909+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,37 +8,19 @@
   ],
   "jobs": [
     {
-      "title": "AI Solution Architect (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-435927",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Cluster Environment, Transportation & Energy. DEINE MISSION Als AI Solution Architect (m/w/d) gestaltest Du die KI-/ML-Gesamtarchitektur für komplexe Enterprise-Umgebungen in der Cloud mit Schwerpunkt Microsoft Azure. Du",
-      "posted_at": 1795956692,
-      "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 58,
-      "match_reason": "Relevant keywords: azure, git",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "B2B Marketing Manager (m/w/d) – Leadgenerierung für Shopify & E-Commerce",
-      "company": "ABxpert GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/abxpert-gmbh/b2b-marketing-manager-leadgenerierung-fur-shopify-e-commerce-berlin-362985",
-      "description": "Freiberuflich · Remote · Hybrid Ein Shopify-Plus-Shop stellt gerade einen Head of E-Commerce ein. Eine D2C-Marke steckt mitten im Relaunch. Ein Händler investiert viel in Paid Ads, aber auf seiner Bestseller-Produktseite bleiben wichtige Kauffragen offen. Du erkennst, bei welchen Marken daraus ein konkreter Bedarf für ABxpert entsteht. Und du baust Kampagnen, aus denen qualifizierte Gespräche und neue Kunden werden. Über ABxpert Wir helfen E-Commerce-Marken, mit Conversion-Optimierung und A/B-Testing mehr aus ihrem bestehenden Shop-Traffic zu machen. Als Shopify Platinum Partner haben wir bereits mit über 250 Shops gearbeitet und mehr als 3.3",
-      "posted_at": 1795899645,
+      "title": "AI Agent Builder Intern (Student Project / 3- 6 Months)",
+      "company": "Transreport Limited",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/transreport-limited/ai-agent-builder-intern-student-project-3-6-months-london-91002",
+      "description": "Location: London - hybrid Type: Full-time Internship / Student Project (3-6 months) Potential to extend into a longer-term contract Transreport is improving travel by helping transport operators deliver accessible journeys more reliably. Our platform connects passenger access needs with operational delivery on the ground, and is used every day by passengers and frontline rail staff to coordinate real journeys. We operate across the UK, Japan, and Europe, and have supported over 10 million assistance requests for more than 1 million users. We are a Series A company, recognised with a King’s Award, and focused on building operational systems th",
+      "posted_at": 1795977051,
       "tags": [
         "Remote",
-        "Marketing Manager"
+        "Data Scientist"
       ],
-      "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: testing",
+      "experience": "Early career mentioned",
+      "score": 70,
+      "match_reason": "Relevant keywords: support, sre",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
@@ -55,23 +37,6 @@
       "experience": "Check listing",
       "score": 28,
       "match_reason": "Relevant keywords: aws",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Senior Oracle Data Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-430239",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance. DEINE MISSION Als Senior Oracle Data Engineer (m/w/d) übernimmst du fachliche Verantwortung für anspruchsvolle Datenbanklösungen und gestaltest performante, sichere Anwendungen auf Basis von Oracle-Tech",
-      "posted_at": 1795956692,
-      "tags": [
-        "Customer Cluster Finance",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 28,
-      "match_reason": "Relevant keywords: git",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     }
