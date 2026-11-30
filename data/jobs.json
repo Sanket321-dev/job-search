@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-11-30T05:00:03.058703+00:00",
+  "updated_at": "2026-11-30T16:39:43.173022+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,15 +8,50 @@
   ],
   "jobs": [
     {
-      "title": "Product Manager Healthcare (m/w/d)",
-      "company": "Famedly GmbH",
+      "title": "HR Data Migration Specialist – Oracle HCM / SAP / ADP (Freelance)",
+      "company": "Sidekick Network GmbH & Co. KG",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/famedly-gmbh/product-manager-healthcare-berlin-225972",
-      "description": "Famedly entwickelt sichere, offene Kommunikationslösungen für das Gesundheitswesen. Auf Basis des Matrix-Protokolls vernetzen wir Kliniken, Praxen, Pflegeeinrichtungen und Krankenkassen, unter anderem als Anbieter für den TI-Messenger. Wir arbeiten in einem regulierten Umfeld mit hohen Anforderungen an Datenschutz und Interoperabilität, und zwar an einem Problem, das im deutschen Gesundheitswesen jeden Tag spürbar ist: Kommunikation, die immer noch über Fax, Telefon und Zettel läuft. Deine Rolle: Als Product Manager Healthcare (m/f/d) verantwortest du das „Warum“ und „Was“ unserer Healthcare-Produkte. Du übersetzt Strategie, Markt- und Nutzer",
-      "posted_at": 1795991438,
+      "url": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/hr-data-migration-specialist-oracle-hcm-sap-adp-freelance-berlin-101177",
+      "description": "We are looking for an experienced, hands-on HR Data Migration Specialist to support an international HR and payroll transformation project. The project involves migrating HR and payroll data from SAP HCM and SAP SuccessFactors Employee Central into Oracle Fusion Cloud HCM and ADP GlobalView. The target data structures and mappings are largely defined. The main challenge now is converting legacy data into the correct upload formats, executing the data loads and ensuring data quality across multiple countries. You will work directly with local HR teams and an established Oracle implementation team, supporting country rollouts in Europe, the Ame",
+      "posted_at": 1796029248,
       "tags": [
         "Remote",
-        "Product Management"
+        "SAP/ERP Consulting",
+        "Development"
+      ],
+      "experience": "Early career mentioned",
+      "score": 70,
+      "match_reason": "Relevant keywords: network, support",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Software Engineer in Test",
+      "company": "Previse Systems AG",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/previse-systems-ag/software-engineer-in-test-zurich-81337",
+      "description": "About Previse Systems Previse Systems founded in 2019, Previse Systems is an innovative software company transforming the world of Energy Trading and Risk Management (ETRM). Our cloud-native SaaS platform, Previse Coral, is built from scratch without legacy code and empowers energy companies to manage their trading operations efficiently, adapt to evolving markets, and scale with confidence. Trusted by leading energy companies, we combine industry expertise, modern technology, and fresh thinking to challenge the status quo and shape the future of energy trading. To complement our team and support our continued growth, we are currently looking",
+      "posted_at": 1796036453,
+      "tags": [
+        "Remote",
+        "Quality Assurance",
+        "Inspection"
+      ],
+      "experience": "Check listing",
+      "score": 53,
+      "match_reason": "Relevant keywords: support",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Account Executive, Product Sales Specialist (Unstructured Data) - DACH",
+      "company": "Rubrik",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/rubrik/remote-account-executive-product-sales-specialist-unstructured-data-dach-177686",
+      "description": "<p><strong>About Team &amp; About Role</strong></p> <p>Rubrik's sales organization helps hospitals, banks, schools and government agencies stay resilient against cyberattacks, malicious insiders and operational disruption, and you'll do it<br>for one of the fastest-growing corners of the data estate: unstructured data on NAS. As the&nbsp;Sales Specialist for NAS Cloud Direct, you own the number for this product in your territory.<br>You'll be the go-to expert in the field, with the tools, enablement and One Rubrik selling&nbsp;motion to take your career, and your earnings, as far as your results allow.</p> <p>As the Sales Specialist for Unstr",
+      "posted_at": 1796032516,
+      "tags": [
+        "Sales"
       ],
       "experience": "Check listing",
       "score": 48,
@@ -25,18 +60,19 @@
       "remote": true
     },
     {
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "location": "Worldwide",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "description": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones. What you’ll do Build and maintain full-stack web applications using React and Next.js . Architect reliable, performant backends and APIs; familiarity with AWS (Lambda, ECS/Fargate, API Gateway, RDS/DynamoDB, S3, CloudFront, Cognito, etc.) is impor",
-      "posted_at": "2026-10-29T18:22:41",
+      "title": "Head of Growth (m/w/d)",
+      "company": "Start To Finish Consulting GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/start-to-finish-consulting-gmbh/head-of-growth-berlin-141414",
+      "description": "Wir sind Start to Finish. Kein Unternehmen kann wachsen ohne das richtige Team. Aus diesem Grund unterstützen wir E-Commerce, SaaS und Mittelstand wie Snocks, Bears with Benefits, Memberspot, MBR-Skin, Cansativa Group und viele weitere dabei, ihre Schlüsselpositionen mit den richtigen Talenten zu besetzen. Mit über 100 zufriedenen Kunden sind wir die #1 Recruiting Boutique für E-Commerce im deutschsprachigen Raum. Unser Kunde sucht Dich! Für eine der bekanntesten D2C-Brands Deutschlands suchen wir einen Head of Growth (m/w/d). Mit über 100 Mio. € Umsatz, mehreren Brands und einem profitablen Geschäftsmodell gehört die Gruppe zu den Top-Player",
+      "posted_at": 1796029248,
       "tags": [
-        "Software Development"
+        "Remote",
+        "Online Marketing"
       ],
       "experience": "Check listing",
-      "score": 28,
-      "match_reason": "Relevant keywords: aws",
+      "score": 48,
+      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
