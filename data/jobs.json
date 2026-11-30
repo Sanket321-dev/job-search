@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-11-29T23:28:26.670909+00:00",
+  "updated_at": "2026-11-30T05:00:03.058703+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,19 +8,19 @@
   ],
   "jobs": [
     {
-      "title": "AI Agent Builder Intern (Student Project / 3- 6 Months)",
-      "company": "Transreport Limited",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/transreport-limited/ai-agent-builder-intern-student-project-3-6-months-london-91002",
-      "description": "Location: London - hybrid Type: Full-time Internship / Student Project (3-6 months) Potential to extend into a longer-term contract Transreport is improving travel by helping transport operators deliver accessible journeys more reliably. Our platform connects passenger access needs with operational delivery on the ground, and is used every day by passengers and frontline rail staff to coordinate real journeys. We operate across the UK, Japan, and Europe, and have supported over 10 million assistance requests for more than 1 million users. We are a Series A company, recognised with a King’s Award, and focused on building operational systems th",
-      "posted_at": 1795977051,
+      "title": "Product Manager Healthcare (m/w/d)",
+      "company": "Famedly GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/famedly-gmbh/product-manager-healthcare-berlin-225972",
+      "description": "Famedly entwickelt sichere, offene Kommunikationslösungen für das Gesundheitswesen. Auf Basis des Matrix-Protokolls vernetzen wir Kliniken, Praxen, Pflegeeinrichtungen und Krankenkassen, unter anderem als Anbieter für den TI-Messenger. Wir arbeiten in einem regulierten Umfeld mit hohen Anforderungen an Datenschutz und Interoperabilität, und zwar an einem Problem, das im deutschen Gesundheitswesen jeden Tag spürbar ist: Kommunikation, die immer noch über Fax, Telefon und Zettel läuft. Deine Rolle: Als Product Manager Healthcare (m/f/d) verantwortest du das „Warum“ und „Was“ unserer Healthcare-Produkte. Du übersetzt Strategie, Markt- und Nutzer",
+      "posted_at": 1795991438,
       "tags": [
         "Remote",
-        "Data Scientist"
+        "Product Management"
       ],
-      "experience": "Early career mentioned",
-      "score": 70,
-      "match_reason": "Relevant keywords: support, sre",
+      "experience": "Check listing",
+      "score": 48,
+      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
@@ -37,6 +37,24 @@
       "experience": "Check listing",
       "score": 28,
       "match_reason": "Relevant keywords: aws",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Remote SAP R2R Functional & System Integration Lead",
+      "company": "PROSTAFF Schweiz GmbH",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-sap-r2r-functional-38-system-integration-lead-zurich-472521",
+      "description": "For a complex SAP S/4HANA transformation, we are looking for an experienced Record-to-Report (R2R) Functional & System Integration Lead. You will lead the functional design and integration of Finance and Treasury processes, combining hands-on SAP configuration and testing with coordination across business and IT teams. Lead the functional design and integration of SAP S/4HANA Finance and Treasury across the R2R workstream. Configure SAP processes, write functional specifications and document unit tests. Coordinate integration testing and manage UAT defects from triage through resolution and retesting. Align Finance, Treasury, Procurement and ",
+      "posted_at": 1795991449,
+      "tags": [
+        "Remote",
+        "SAP/ERP Consulting",
+        "Development"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: testing",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     }
