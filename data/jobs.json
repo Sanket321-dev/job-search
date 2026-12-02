@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-01T07:25:44.883089+00:00",
+  "updated_at": "2026-12-02T05:11:13.106385+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,33 +8,49 @@
   ],
   "jobs": [
     {
-      "title": "Software Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-52522",
-      "description": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen. Must-have Anforderungen Mehrjährige Erfahrung im Software-Test",
-      "posted_at": 1796095916,
+      "title": "Junior Influencer Manager (m/w/d) – AI-native | E-Commerce, Remote",
+      "company": "SKINBRO GmbH",
+      "location": "Hamburg",
+      "url": "https://www.arbeitnow.com/jobs/companies/skinbro-gmbh/junior-influencer-manager-ai-native-e-commerce-remote-hamburg-36316",
+      "description": "SKINBRO GmbH · Vollzeit · Remote Du hast noch nie eine Influencer-Kooperation verhandelt? Kein Problem. Das bringen wir dir bei. Was wir dir nicht beibringen können: die Lust, mit KI zu arbeiten. Die musst du mitbringen. Influencer ist bei uns kein Nebenprojekt, sondern einer unserer stärksten Wachstumskanäle, mit klarem Fokus auf YouTube. Wir bauen dafür gerade ein eigenes Team auf, und du bist von Anfang an dabei. Du startest in der operativen Arbeit, also Creator finden, anschreiben und Kooperationen sauber abwickeln. Schritt für Schritt übernimmst du dann eigene Verhandlungen und eigene Creator-Beziehungen. Bevor du weiterliest, der wicht",
+      "posted_at": 1796146263,
       "tags": [
-        "Software Engineering",
-        "Remote"
+        "Remote",
+        "Social Media Manager"
       ],
-      "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: testing",
+      "experience": "Early career mentioned",
+      "score": 60,
+      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
     {
-      "title": "Test Engineer – Testdesign, Testkoordination, Testautomatisierung (m/w/d)",
-      "company": "Rockstardevelopers GmbH",
+      "title": "Strategic Account Manager Public Sector (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-strategic-account-manager-public-sector-karlsruhe-118891",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Sales. DEINE MISSION Als Strategic Account Manager Public Sector (m/w/d) verantwortest Du die strategische Weiterentwicklung unserer Kundenbeziehungen im öffentlichen Sektor. Mit Deinem Netzwerk, Deinem Marktverstän",
+      "posted_at": 1796183502,
+      "tags": [
+        "Core Cluster Sales",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 53,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Business Development Manager:in B2B (m/w/d) – Weiterbildung & KI für Unternehmen",
+      "company": "DataSmart Point GmbH",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/test-engineer-testdesign-testkoordination-testautomatisierung-berlin-98287",
-      "description": "Wer wir sind Rockstardevelopers, gegründet 2015 in Mannheim, weitere Büros in Stuttgart und München. Wir sind ein Software-Entwickler mit Erfahrung aus hunderten von individuellen Projekten für Enterprise- und Mittelstands-Kunden. Kurze Wege, ehrliches Feedback, keine politischen Spielchen. Keine Hierarchie-Ebenen zwischen dir und den Leuten, die Entscheidungen treffen. Deine Aufgaben Du testest Fachanwendungen bei großen Unternehmen aus Mobilität und Logistik, eingebettet in deren Teams. Du arbeitest eng mit Fachbereich und Entwicklung zusammen und sorgst dafür, dass eine Lieferung fachlich stimmt, bevor sie in Betrieb geht. Testfälle aus fa",
-      "posted_at": 1796103031,
+      "url": "https://www.arbeitnow.com/jobs/companies/datasmart-point-gmbh/business-development-managerin-b2b-weiterbildung-ki-fur-unternehmen-berlin-228036",
+      "description": "Du siehst überall Unternehmen, die mit KI und Daten noch nicht so richtig wissen, wohin? Und du hast Lust, daraus ein eigenes Geschäftsfeld zu machen? Dann suchen wir genau dich. Die DataSmart Point Academy ist ein AZAV-zertifizierter Weiterbildungsträger aus Berlin. Bisher qualifizieren wir vor allem Einzelpersonen in Data Analytics, Data Science und KI, live und vollständig online. Jetzt wollen wir unser Geschäft mit Unternehmen aufbauen und suchen jemanden, der diesen Bereich mit uns von Grund auf entwickelt. Vieles ist noch offen, und das ist Absicht: Wie das B2B-Geschäft am Ende aussieht, gestaltest du maßgeblich mit. Aufgaben Du baust u",
+      "posted_at": 1796142659,
       "tags": [
         "Remote",
-        "Quality Assurance",
-        "Inspection"
+        "Business Development"
       ],
       "experience": "Check listing",
       "score": 48,
@@ -43,35 +59,86 @@
       "remote": true
     },
     {
-      "title": "Founding Solutions & Customer Success Engineer (m/f/d)",
-      "company": "Formbricks GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/formbricks-gmbh/founding-solutions-customer-success-engineer-berlin-88627",
-      "description": "Formbricks is the open-source Experience Management platform. Large enterprises are moving their experience programs from legacy XM platforms to Formbricks, and AI is changing what those programs can do. You'll make those deployments succeed, help customers put AI to work on their feedback data, and be the first hire building customer success at Formbricks. Key information Seniority: 7+ years in customer-facing technical roles in enterprise B2B SaaS Ownership: Go-live, adoption, renewal and expansion for our enterprise customers, plus the technical win in the enterprise evaluations that bring them in What you'll work with: Formbricks Cloud an",
-      "posted_at": 1796070638,
+      "title": "Senior Frontend Developer",
+      "company": "Divio",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/divio/remote-senior-frontend-developer-germany-74151",
+      "description": "About Divio Divio is a remote-first company spread across Europe. Our core product is a multi-cloud Platform-as-a-Service (PaaS) for deploying and managing web applications, used by agencies, developers, and enterprises who want to move fast without DevOps overhead. Alongside our platform, we provide application development and support services to a select group of key enterprise accounts. They rely on us not just for their infrastructure, but also to build, evolve, and support the applications that run on it. Because we run the platform as well as the code, we own the whole chain from development to production. The role You will join a small",
+      "posted_at": 1796149203,
       "tags": [
-        "Remote",
-        "Customer Service"
+        "Engineering",
+        "Computer Software",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 33,
+      "match_reason": "Relevant keywords: support, devops",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Full-Stack Developer",
+      "company": "Fluence International, Inc.",
+      "location": "Worldwide",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "description": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones. What you’ll do Build and maintain full-stack web applications using React and Next.js . Architect reliable, performant backends and APIs; familiarity with AWS (Lambda, ECS/Fargate, API Gateway, RDS/DynamoDB, S3, CloudFront, Cognito, etc.) is impor",
+      "posted_at": "2026-11-29T18:56:57",
+      "tags": [
+        "Software Development"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: aws",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Practice Lead Public Sector (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-practice-lead-public-sector-karlsruhe-226693",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Sales. DEINE MISSION Als Practice Lead Public Sector (m/w/d) verantwortest Du komplexe Beratungsmandate im öffentlichen Sektor von der strategischen Konzeption bis zur erfolgreichen Umsetzung. Dabei verbindest Du Co",
+      "posted_at": 1796183502,
+      "tags": [
+        "Core Cluster Sales",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Principal Solutions Engineer",
+      "company": "Radiant",
+      "location": "United Kingdom - Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/remote-principal-solutions-engineer-151750",
+      "description": "At a glance Team: Customer Office Reports to: VP Solutions Engineering Location: UK, open to European based candidates Work model: remote with regular traveling in the UK Contract: Permanent, full time Who we are Radiant is the first fully integrated AI infrastructure platform. From the capital stack to the software stack, we are defining the utility model for the fourth industrial revolution and building the leading AI cloud for developers. Trusted by technology giants. Adopted by builders. Partnered with nations. Our Solutions Engineering team works with customers building demanding AI systems. We connect their technical needs with Radiant’",
+      "posted_at": 1796172011,
+      "tags": [
+        "Customer Office"
       ],
       "experience": "Check listing",
       "score": 23,
       "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
+      "remote": false
     },
     {
-      "title": "Senior Infrastructure Solutions Engineer",
-      "company": "planetlabs",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.nl/jobs/companies/planetlabs/remote-senior-infrastructure-solutions-engineer-77247",
-      "description": "<div class=\"content-intro\"><p><strong>Welcome to Planet. We believe in using space to help life on Earth.</strong></p> <p>Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one.</p> <p>Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles.</",
-      "posted_at": 1796097326,
+      "title": "Senior/Leading Software Engineer (fintech)",
+      "company": "TechBiz Global GmbH",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/remote-senior-leading-software-engineer-fintech-berlin-499435",
+      "description": "At TechBiz Global, we are providing recruitment service to our TOP clients from our portfolio. We are currently seeking an Senior/Leading Software Engineer specialist to join one of our clients ' teams. If you're looking for an exciting opportunity to grow in a innovative environment, this could be the perfect fit for you. Our client leverage AWS container technologies to build highly scalable, fault-tolerant microservices architecture. They utilize gRPC to design services that are fast enough for high-performance, create interfaces that can evolve over time without breaking existing components and reuse the same communications primitives acr",
+      "posted_at": 1796183500,
       "tags": [
-        "Infrastructure and Operations"
+        "Engineering",
+        "Remote"
       ],
       "experience": "Check listing",
-      "score": 23,
-      "match_reason": "Relevant keywords: role-family match",
+      "score": 20,
+      "match_reason": "Relevant keywords: aws",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     }
