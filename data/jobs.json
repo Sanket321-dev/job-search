@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-04T15:30:10.302261+00:00",
+  "updated_at": "2026-12-04T22:52:18.996212+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,84 +8,19 @@
   ],
   "jobs": [
     {
-      "title": "Legal & Policy Localization Tester – Website UAT",
-      "company": "LILT (Production)",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-legal-policy-localization-tester-website-uat-276613",
-      "description": "About the project LILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea). Once translation is complete, native testers review the localized pages on a staging version of the site (user acceptance testing) before launch. What you'll do Check translated legal and policy pages in context on the staging site: terms of service, privacy policies, data processing agreements, acceptable use policies and AI safety and governance documents. Spot and log issues with legal accuracy, terminology, consistency, layo",
-      "posted_at": 1796388013,
+      "title": "Senior People Operations Manager (all genders) – befristet auf 2 Jahre",
+      "company": "teccle group GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/teccle-group-gmbh/remote-senior-people-operations-manager-all-genders-befristet-auf-2-jahre-berlin-418702",
+      "description": "Mit über 650 Kolleg:innen an 19 Standorten in ganz Deutschland gestalten wir bei teccle die Zukunft der IT. Seit 2020 bringen wir starke IT-Unternehmen mit unterschiedlichsten Schwerpunkten unter einem Dach zusammen - und entwickeln uns so zu einem der führenden IT-Dienstleister im Land. Unser Ziel: IT-Lösungen schaffen, die wirklich weiterhelfen - verständlich, flexibel und zukunftsfähig. Für unsere Kund:innen und gemeinsam mit einem Team, das Technik genauso liebt wie neue Ideen. Als Teil der teccle group steht die teccle wave für ganzheitliche Cloud-Lösungen und digitale Transformation im deutschen Mittelstand. Zur Verstärkung unseres Peop",
+      "posted_at": 1796409088,
       "tags": [
-        "LiltLancer Community"
-      ],
-      "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: testing",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT",
-      "company": "LILT (Production)",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
-      "description": "About the project LILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea). Once translation is complete, native testers review the localized pages on a staging version of the site (user acceptance testing) before launch. What you'll do Check translated technical pages in context on the staging site: AI research articles, engineering posts and cybersecurity and threat intelligence reports. Spot and log issues with technical accuracy, terminology, truncation, layout and untranslated text. Describe each i",
-      "posted_at": 1796388013,
-      "tags": [
-        "LiltLancer Community"
-      ],
-      "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: testing",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Website Localization Tester (Tech Marketing) – Website UAT",
-      "company": "LILT (Production)",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-website-localization-tester-tech-marketing-website-uat-268748",
-      "description": "About the project LILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea). Once translation is complete, native testers review the localized pages on a staging version of the site (user acceptance testing) before launch. What you'll do Check translated pages in context on the staging site: news articles, product and model pages, careers pages and company information. Spot and log issues with tone, fluency, terminology, truncation, layout and untranslated text. Describe each issue clearly so it can be f",
-      "posted_at": 1796388013,
-      "tags": [
-        "LiltLancer Community"
-      ],
-      "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: testing",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "(Senior) Network Engineer (m/w/d)",
-      "company": "noris network AG",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-network-engineer-berlin-442141",
-      "description": "Die noris network AG steht für innovative, sichere und nachhaltige IT-Lösungen. Mit über 600 engagierten Mitarbeitenden entwickeln wir leistungsstarke Services in den Bereichen Cloud, Datacenter, Network & Security sowie Managed Applications – betrieben auf einer hochmodernen, mehrfach zertifizierten IT-Infrastruktur mit eigenen Hochsicherheitsrechenzentren. Seit 1993 sind wir kontinuierlich gewachsen und zählen heute zu den führenden IT-Spezialisten in Deutschland. Unser größtes Kapital? Ein starkes, diverses Team mit einem gemeinsamen Ziel: die digitale Zukunft unserer Kunden aktiv mitzugestalten. Deshalb fördern wir Eigenverantwortung, Wei",
-      "posted_at": 1796378464,
-      "tags": [
-        "Remote",
-        "System and Network Administration"
-      ],
-      "experience": "Check listing",
-      "score": 38,
-      "match_reason": "Relevant keywords: git, network, sre",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Senior DevOps Engineer",
-      "company": "sustaind GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-393439",
-      "description": "Mit Sustaind bauen wir KI-Agenten, die jede für unsere B2B-Kunden relevante Rechtsänderung verfolgen : täglich, weltweit und ohne manuelle Recherche. Unsere Kunden nutzen diese Daten, um Compliance-Risiken zu minimieren und Rechtspflichten weltweit zu managen. Als einer der ersten Anbieter im Legal-Monitoring bieten wir dazu, gemeinsam mit der Great Lakes Insurance SE (Munich-Re-Gruppe), eine Leistungsgarantie für Richtigkeit, Vollständigkeit und Aktualität an. Das bedeutet eine echte Haftungsumkehr: Unsere Kunden tragen das Risiko von KI-Fehlern nicht mehr allein. Bei uns baust Du eine Plattform, auf der das sicher, nachvollziehbar, zertifiz",
-      "posted_at": 1796380284,
-      "tags": [
-        "Remote",
-        "System and Network Administration"
+        "People Experience",
+        "Remote"
       ],
       "experience": "Check listing",
       "score": 33,
-      "match_reason": "Relevant keywords: network, devops",
+      "match_reason": "Relevant keywords: git, rhel",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
@@ -106,18 +41,36 @@
       "remote": true
     },
     {
-      "title": "Senior Product Designer",
-      "company": "Cosuno",
-      "location": "Berlin/Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-product-designer-berlin-168848",
-      "description": "Your mission Take full ownership of complex features and product areas end-to-end, working in close collaboration with the Product Team — from ideation and prototype testing to ready-to-ship visual designs. Collaborate with our Product Design Team to evolve our design language and ensure a cohesive experience across both sides of the platform. Work hand-in-hand with our product and engineering teams, identifying high-impact UX opportunities and delivering solutions that are technically feasible and ship fast. Translate concepts into high-fidelity designs and prototypes using Figma and AI tools like Claude Code, adhering to and evolving our sc",
-      "posted_at": 1796388013,
+      "title": "Senior Content Marketing Manager (m/w/d) – LinkedIn & Video – 100 % Remote",
+      "company": "neoBIM GmbH",
+      "location": "Karlsruhe",
+      "url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/senior-content-marketing-manager-linkedin-video-100-remote-karlsruhe-232318",
+      "description": "Über neoBIM neoBIM entwickelt KI-Software für die Bau- und Immobilienbranche. Unser Konfigurator macht aus einem Grundstück Gebäudevarianten mit Wirtschaftlichkeitsrechnung, unser zweites Produkt liest Gemeinderatsprotokolle und findet Bauvorhaben, bevor sie ausgeschrieben werden. Unsere Kunden sind Systembauer, Generalunternehmer und Bauträger. PLIERA (pliera.com) ist unsere Produktmarke. Unsere Gründer sind Pioniere der Architektursoftware und wissen, wie man ein Produkt zum Branchenstandard macht. Bisher entstehen fast alle Gespräche über unseren Outbound-Vertrieb und Messen. Das änderst du: Als erste Marketing-Person baust du Inbound auf,",
+      "posted_at": 1796394669,
       "tags": [
-        "Tech"
+        "Remote",
+        "Social Media Manager"
       ],
       "experience": "Check listing",
       "score": 28,
-      "match_reason": "Relevant keywords: testing",
+      "match_reason": "Relevant keywords: sre",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "🔥Senior Sales Executive (m|w|d) Software as a Service",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Remote Deutschlandweit",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-sales-executive-mwd-software-as-a-service-458913",
+      "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior Sales Executive (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss . Schranken, Tickets & Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲 🌴 DEINE BENEFITS: Flexibles Arbeiten: Hybrides Arbeiten in München oder vollstän",
+      "posted_at": 1796394012,
+      "tags": [
+        "Sales",
+        "high school or equivalent"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": false
     }
