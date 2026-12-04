@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-04T06:33:30.361245+00:00",
+  "updated_at": "2026-12-04T15:30:10.302261+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,20 +8,84 @@
   ],
   "jobs": [
     {
-      "title": "AI Solution Architect (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-327827",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Cluster Environment, Transportation & Energy. DEINE MISSION Als AI Solution Architect (m/w/d) gestaltest Du die KI-/ML-Gesamtarchitektur für komplexe Enterprise-Umgebungen in der Cloud mit Schwerpunkt Microsoft Azure. Du",
-      "posted_at": 1796334708,
+      "title": "Legal & Policy Localization Tester – Website UAT",
+      "company": "LILT (Production)",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-legal-policy-localization-tester-website-uat-276613",
+      "description": "About the project LILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea). Once translation is complete, native testers review the localized pages on a staging version of the site (user acceptance testing) before launch. What you'll do Check translated legal and policy pages in context on the staging site: terms of service, privacy policies, data processing agreements, acceptable use policies and AI safety and governance documents. Spot and log issues with legal accuracy, terminology, consistency, layo",
+      "posted_at": 1796388013,
       "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
+        "LiltLancer Community"
       ],
       "experience": "Check listing",
-      "score": 58,
-      "match_reason": "Relevant keywords: azure, git",
+      "score": 53,
+      "match_reason": "Relevant keywords: testing",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT",
+      "company": "LILT (Production)",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
+      "description": "About the project LILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea). Once translation is complete, native testers review the localized pages on a staging version of the site (user acceptance testing) before launch. What you'll do Check translated technical pages in context on the staging site: AI research articles, engineering posts and cybersecurity and threat intelligence reports. Spot and log issues with technical accuracy, terminology, truncation, layout and untranslated text. Describe each i",
+      "posted_at": 1796388013,
+      "tags": [
+        "LiltLancer Community"
+      ],
+      "experience": "Check listing",
+      "score": 53,
+      "match_reason": "Relevant keywords: testing",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Website Localization Tester (Tech Marketing) – Website UAT",
+      "company": "LILT (Production)",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-website-localization-tester-tech-marketing-website-uat-268748",
+      "description": "About the project LILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea). Once translation is complete, native testers review the localized pages on a staging version of the site (user acceptance testing) before launch. What you'll do Check translated pages in context on the staging site: news articles, product and model pages, careers pages and company information. Spot and log issues with tone, fluency, terminology, truncation, layout and untranslated text. Describe each issue clearly so it can be f",
+      "posted_at": 1796388013,
+      "tags": [
+        "LiltLancer Community"
+      ],
+      "experience": "Check listing",
+      "score": 53,
+      "match_reason": "Relevant keywords: testing",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "(Senior) Network Engineer (m/w/d)",
+      "company": "noris network AG",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-network-engineer-berlin-442141",
+      "description": "Die noris network AG steht für innovative, sichere und nachhaltige IT-Lösungen. Mit über 600 engagierten Mitarbeitenden entwickeln wir leistungsstarke Services in den Bereichen Cloud, Datacenter, Network & Security sowie Managed Applications – betrieben auf einer hochmodernen, mehrfach zertifizierten IT-Infrastruktur mit eigenen Hochsicherheitsrechenzentren. Seit 1993 sind wir kontinuierlich gewachsen und zählen heute zu den führenden IT-Spezialisten in Deutschland. Unser größtes Kapital? Ein starkes, diverses Team mit einem gemeinsamen Ziel: die digitale Zukunft unserer Kunden aktiv mitzugestalten. Deshalb fördern wir Eigenverantwortung, Wei",
+      "posted_at": 1796378464,
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "experience": "Check listing",
+      "score": 38,
+      "match_reason": "Relevant keywords: git, network, sre",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "sustaind GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-393439",
+      "description": "Mit Sustaind bauen wir KI-Agenten, die jede für unsere B2B-Kunden relevante Rechtsänderung verfolgen : täglich, weltweit und ohne manuelle Recherche. Unsere Kunden nutzen diese Daten, um Compliance-Risiken zu minimieren und Rechtspflichten weltweit zu managen. Als einer der ersten Anbieter im Legal-Monitoring bieten wir dazu, gemeinsam mit der Great Lakes Insurance SE (Munich-Re-Gruppe), eine Leistungsgarantie für Richtigkeit, Vollständigkeit und Aktualität an. Das bedeutet eine echte Haftungsumkehr: Unsere Kunden tragen das Risiko von KI-Fehlern nicht mehr allein. Bei uns baust Du eine Plattform, auf der das sicher, nachvollziehbar, zertifiz",
+      "posted_at": 1796380284,
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "experience": "Check listing",
+      "score": 33,
+      "match_reason": "Relevant keywords: network, devops",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
@@ -42,56 +106,20 @@
       "remote": true
     },
     {
-      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-183089",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Healthcare. DEINE MISSION Für den Ausbau unserer Healthcare-Aktivitäten suchen wir eine erfahrene Persönlichkeit mit tiefem Verständnis der gesetzlichen Krankenversicherung (GKV), ausgeprägter Architektur-Expert",
-      "posted_at": 1796334708,
+      "title": "Senior Product Designer",
+      "company": "Cosuno",
+      "location": "Berlin/Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-product-designer-berlin-168848",
+      "description": "Your mission Take full ownership of complex features and product areas end-to-end, working in close collaboration with the Product Team — from ideation and prototype testing to ready-to-ship visual designs. Collaborate with our Product Design Team to evolve our design language and ensure a cohesive experience across both sides of the platform. Work hand-in-hand with our product and engineering teams, identifying high-impact UX opportunities and delivering solutions that are technically feasible and ship fast. Translate concepts into high-fidelity designs and prototypes using Figma and AI tools like Claude Code, adhering to and evolving our sc",
+      "posted_at": 1796388013,
       "tags": [
-        "Customer Cluster Healthcare",
-        "Remote"
+        "Tech"
       ],
       "experience": "Check listing",
       "score": 28,
-      "match_reason": "Relevant keywords: git",
+      "match_reason": "Relevant keywords: testing",
       "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Senior Oracle Data Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-38415",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance. DEINE MISSION Als Senior Oracle Data Engineer (m/w/d) übernimmst du fachliche Verantwortung für anspruchsvolle Datenbanklösungen und gestaltest performante, sichere Anwendungen auf Basis von Oracle-Tech",
-      "posted_at": 1796334708,
-      "tags": [
-        "Customer Cluster Finance",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 28,
-      "match_reason": "Relevant keywords: git",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Lead System Architect",
-      "company": "European Dynamics",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-lead-system-architect-france-98325",
-      "description": "We currently have a vacancy for a Lead System Architect fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the team of the company that will closely cooperate with a major client’s IT team on site. Your tasks Define and review solution architectures across Databricks, data marts, Power BI, APIs, download services, the Reporting Hub and access-control mechanisms; Provide architectural guidance to data, Power BI, integration and platform engineering teams; Establish and apply technical standards, integration patterns and non-func",
-      "posted_at": 1796350822,
-      "tags": [
-        "Computer Software",
-        "PRD",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 15,
-      "match_reason": "Relevant keywords: role-family match",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
+      "remote": false
     }
   ],
   "note": "Availability is not guaranteed; confirm each opening on its source page."
