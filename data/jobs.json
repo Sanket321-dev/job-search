@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-05T03:57:36.870508+00:00",
+  "updated_at": "2026-12-05T12:53:43.078032+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,52 +8,35 @@
   ],
   "jobs": [
     {
-      "title": "Technical Support Engineer, L2",
-      "company": "Lemonway",
-      "location": "Poste à distance",
-      "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-343391",
-      "description": "Lemonway est un établissement de paiement européen qui accompagne des marketplaces, plateformes de financement participatif et e-commerçants dans la gestion de leurs paiements, wallets et parcours KYC. Au sein de l’équipe Customer Services, le support L2 prend en charge les demandes techniques complexes qui nécessitent une investigation approfondie. L’équipe travaille en lien étroit avec le Customer Care, le Produit, le Développement, l’Infrastructure, le KYC et les équipes d’intégration. Le périmètre couvre notamment les APIs, l’Online Onboarding, le KYC, les comptes et wallets, les dashboards partenaires, les back-offices et les outils opér",
-      "posted_at": 1796430697,
+      "title": "Software Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-58095",
+      "description": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen. Must-have Anforderungen Mehrjährige Erfahrung im Software-Test",
+      "posted_at": 1796452300,
       "tags": [
-        "Operations",
+        "Software Engineering",
         "Remote"
       ],
       "experience": "Check listing",
       "score": 53,
-      "match_reason": "Relevant keywords: support",
+      "match_reason": "Relevant keywords: testing",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
     {
-      "title": "Senior People Operations Manager (all genders) – befristet auf 2 Jahre",
-      "company": "teccle group GmbH",
+      "title": "(Senior) Sales Manager SaaS (m|w|d)",
+      "company": "ANGEHEUERT GmbH",
       "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/teccle-group-gmbh/remote-senior-people-operations-manager-all-genders-befristet-auf-2-jahre-berlin-418702",
-      "description": "Mit über 650 Kolleg:innen an 19 Standorten in ganz Deutschland gestalten wir bei teccle die Zukunft der IT. Seit 2020 bringen wir starke IT-Unternehmen mit unterschiedlichsten Schwerpunkten unter einem Dach zusammen - und entwickeln uns so zu einem der führenden IT-Dienstleister im Land. Unser Ziel: IT-Lösungen schaffen, die wirklich weiterhelfen - verständlich, flexibel und zukunftsfähig. Für unsere Kund:innen und gemeinsam mit einem Team, das Technik genauso liebt wie neue Ideen. Als Teil der teccle group steht die teccle wave für ganzheitliche Cloud-Lösungen und digitale Transformation im deutschen Mittelstand. Zur Verstärkung unseres Peop",
-      "posted_at": 1796409088,
+      "url": "https://www.arbeitnow.ch/jobs/companies/angeheuert-gmbh/remote-senior-sales-manager-saas-mwd-bern-100507",
+      "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert? Dann werde zur Speerspitze unserer Expansion in der Schweiz. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH-Raum etabliert . Jetzt soll die Expansion in der Schweiz gezielt vorangetrieben werden. Als (Senior) Sales Executive Schweiz (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss. Schranken, Tickets & Parkscheiben waren gestern. Jetzt kommt Parken 2.0. 🚗📲 ",
+      "posted_at": 1796452295,
       "tags": [
-        "People Experience",
         "Remote"
       ],
       "experience": "Check listing",
-      "score": 33,
-      "match_reason": "Relevant keywords: git, rhel",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
-      "company": "gitlab",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-staff-sre-architecture-engineering-hosted-runners-173975",
-      "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and",
-      "posted_at": 1796432122,
-      "tags": [
-        "Architecture Engineering"
-      ],
-      "experience": "Check listing",
-      "score": 33,
-      "match_reason": "Relevant keywords: git, sre",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
@@ -70,6 +53,134 @@
       "experience": "Check listing",
       "score": 28,
       "match_reason": "Relevant keywords: aws",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT | 100 % Remote Deutschland",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-dusseldorf-279780",
+      "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior New Business Manager (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss . Schranken, Tickets & Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲 🌴 DEINE BENEFITS: Flexibles Arbeiten: Hybrides Arbeiten in München oder vol",
+      "posted_at": 1796452295,
+      "tags": [
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "📈 (Senior) New Business Manager (h/f/d) | Suisse Romande ⚡ SaaS & IoT",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.ch/jobs/companies/angeheuert-gmbh/remote-senior-new-business-manager-suisse-romande-saas-iot-genf-482689",
+      "description": "Tu veux donner du sens à ton travail commercial et contribuer à une mission à fort impact ? Tu parles couramment français et allemand et tu aimes conquérir de nouveaux clients ? Rejoins nous et participe activement au développement du marché suisse. Notre client réinvente la gestion du stationnement grâce à la reconnaissance automatique des plaques d’immatriculation, à une solution cloud et à des solutions de paiement digitales. Déjà présent sur plus de 500 sites dans la région DACH , le système poursuit aujourd’hui son expansion en Suisse. En tant que (Senior) New Business Manager (h/f/d) , tu identifies de nouvelles opportunités commerciale",
+      "posted_at": 1796452295,
+      "tags": [
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "📈 (Senior) New Business Manager (h/f/d) | Suisse Romande ⚡ SaaS & IoT",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.ch/jobs/companies/angeheuert-gmbh/remote-senior-new-business-manager-suisse-romande-saas-iot-lausanne-485576",
+      "description": "Tu veux donner du sens à ton travail commercial et contribuer à une mission à fort impact ? Tu parles couramment français et allemand et tu aimes conquérir de nouveaux clients ? Rejoins nous et participe activement au développement du marché suisse. Notre client réinvente la gestion du stationnement grâce à la reconnaissance automatique des plaques d’immatriculation, à une solution cloud et à des solutions de paiement digitales. Déjà présent sur plus de 500 sites dans la région DACH , le système poursuit aujourd’hui son expansion en Suisse. En tant que (Senior) New Business Manager (h/f/d) , tu identifies de nouvelles opportunités commerciale",
+      "posted_at": 1796452295,
+      "tags": [
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "📈 (Senior) New Business Manager (h/f/d) | Suisse Romande ⚡ SaaS & IoT",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.ch/jobs/companies/angeheuert-gmbh/remote-senior-new-business-manager-suisse-romande-saas-iot-neuchatel-88490",
+      "description": "Tu veux donner du sens à ton travail commercial et contribuer à une mission à fort impact ? Tu parles couramment français et allemand et tu aimes conquérir de nouveaux clients ? Rejoins nous et participe activement au développement du marché suisse. Notre client réinvente la gestion du stationnement grâce à la reconnaissance automatique des plaques d’immatriculation, à une solution cloud et à des solutions de paiement digitales. Déjà présent sur plus de 500 sites dans la région DACH , le système poursuit aujourd’hui son expansion en Suisse. En tant que (Senior) New Business Manager (h/f/d) , tu identifies de nouvelles opportunités commerciale",
+      "posted_at": 1796452295,
+      "tags": [
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "📈 Senior Sales Executive (m|w|d) 100 % Remote DE ⚡ SaaS, IoT & PropTech",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-executive-mwd-100-remote-de-saas-iot-proptech-leipzig-342757",
+      "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior Sales Executive (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss . Schranken, Tickets & Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲 🌴 DEINE BENEFITS: Flexibles Arbeiten: Hybrides Arbeiten in München oder vollstän",
+      "posted_at": 1796452295,
+      "tags": [
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "📈 Senior Sales Executive (m|w|d) 100 % Remote DE ⚡ SaaS, IoT & PropTech",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-executive-mwd-100-remote-de-saas-iot-proptech-hamburg-331674",
+      "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior Sales Executive (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss . Schranken, Tickets & Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲 🌴 DEINE BENEFITS: Flexibles Arbeiten: Hybrides Arbeiten in München oder vollstän",
+      "posted_at": 1796452295,
+      "tags": [
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "🔥 SaaS Senior Sales Executive | Firmenwagen, uncapped Bonus, Impact (m|w|d)",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-saas-senior-sales-executive-firmenwagen-uncapped-bonus-impact-mwd-deutschlandweit-253714",
+      "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior Sales Executive (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss . Schranken, Tickets & Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲 🌴 DEINE BENEFITS: Flexibles Arbeiten: Hybrides Arbeiten in München oder vollstän",
+      "posted_at": 1796452295,
+      "tags": [
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "🔥Senior Sales Executive (m|w|d) Software as a Service",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-sales-executive-mwd-software-as-a-service-439182",
+      "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior Sales Executive (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss . Schranken, Tickets & Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲 🌴 DEINE BENEFITS: Flexibles Arbeiten: Hybrides Arbeiten in München oder vollstän",
+      "posted_at": 1796452295,
+      "tags": [
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     }
