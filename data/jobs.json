@@ -1,12 +1,46 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-06T11:07:35.549613+00:00",
+  "updated_at": "2026-12-06T19:38:30.675350+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
     "Remotive remote API"
   ],
   "jobs": [
+    {
+      "title": "AI Engineer / Full-Stack Developer (m/w/d)",
+      "company": "Tim&Co",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/timco/ai-engineer-full-stack-developer-berlin-423233",
+      "description": "Wir von Tim & Co , einem Design- und Digitalbüro mit langjähriger Erfahrung in der Entwicklung digitaler Produkte, suchen für ein junges Tech-Startup einen erfahrenen AI Engineer / Full-Stack Developer (m/w/d) . Unser Auftraggeber entwickelt eine innovative, cloudbasierte SaaS-Plattform mit einem starken Fokus auf künstliche Intelligenz, Automatisierung und intelligente digitale Prozesse. Für den weiteren Aufbau der Plattform suchen wir eine technisch versierte Persönlichkeit, die moderne Software nicht nur konzipiert, sondern auch eigenständig entwickelt und produktiv umsetzt. Du arbeitest eng mit dem Gründerteam zusammen, übernimmst technis",
+      "posted_at": 1796571054,
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "experience": "Check listing",
+      "score": 53,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Freelance Technical Product Owner – Enterprise AI & AWS Cloud (m/w/d) | Remote",
+      "company": "Time to hire",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/time-to-hire/freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799",
+      "description": "Projektumfeld Für ein Kundenprojekt innerhalb suchen wir einen erfahrenen Technical Product Owner zur strategischen und operativen Weiterentwicklung einer zentralen KI-Plattform. Im Mittelpunkt des Vorhabens steht die Bereitstellung einer unternehmensweiten Plattform, die Führungskräften, Fachabteilungen und Mitarbeitenden einen effizienten Zugang zu modernen KI-Technologien ermöglicht. Gesucht wird eine Persönlichkeit, die technisches Verständnis mit ausgeprägter Produktmanagementkompetenz verbindet und die Schnittstelle zwischen Business und technischen Umsetzungsteams bildet. Aufgaben und Verantwortlichkeiten Definition einer nachhaltigen ",
+      "posted_at": 1796553056,
+      "tags": [
+        "Remote",
+        "Product Management"
+      ],
+      "experience": "Check listing",
+      "score": 53,
+      "match_reason": "Relevant keywords: aws",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
     {
       "title": "Software Test Engineer",
       "company": "SwissPeak Partners GmbH",
@@ -25,19 +59,19 @@
       "remote": true
     },
     {
-      "title": "Didn't find a suitable position? – Show Us What You’ve Got with an Unsolicited Application!",
-      "company": "Amperecloud GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/didnt-find-a-suitable-position-show-us-what-youve-got-with-an-unsolicited-application-berlin-141301",
-      "description": "Job Description Are you ready to be part of an innovative team driving the clean energy transition? At Amperecloud, we are building the platform for automated production, trading and consumption across all forms and market players in renewable energy. As a Marketing Manager, your main objective will be to identify and seize new growth channels, enabling us to meet our pipeline and ARR targets. Together with our Head of Marketing you will develop new demand gen strategies, create content for them, do tests and in the end build an efficient, scalable & best-in-class revenue marketing engine. Sounds exciting? It for sure is. Show us what you’ve ",
-      "posted_at": 1796531462,
+      "title": "Strategic Account Manager Public Sector (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-strategic-account-manager-public-sector-karlsruhe-98021",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Sales. DEINE MISSION Als Strategic Account Manager Public Sector (m/w/d) verantwortest Du die strategische Weiterentwicklung unserer Kundenbeziehungen im öffentlichen Sektor. Mit Deinem Netzwerk, Deinem Marktverstän",
+      "posted_at": 1796560284,
       "tags": [
-        "Remote",
-        "IT"
+        "Core Cluster Sales",
+        "Remote"
       ],
       "experience": "Check listing",
-      "score": 48,
-      "match_reason": "Relevant keywords: role-family match",
+      "score": 53,
+      "match_reason": "Relevant keywords: git",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
@@ -74,42 +108,27 @@
       "remote": true
     },
     {
+      "title": "Practice Lead Public Sector (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-practice-lead-public-sector-karlsruhe-19562",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Sales. DEINE MISSION Als Practice Lead Public Sector (m/w/d) verantwortest Du komplexe Beratungsmandate im öffentlichen Sektor von der strategischen Konzeption bis zur erfolgreichen Umsetzung. Dabei verbindest Du Co",
+      "posted_at": 1796560284,
+      "tags": [
+        "Core Cluster Sales",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
       "title": "📈 (Senior) New Business Manager (h/f/d) | Suisse Romande ⚡ SaaS & IoT",
       "company": "ANGEHEUERT GmbH",
       "location": "Homeoffice",
       "url": "https://www.arbeitnow.ch/jobs/companies/angeheuert-gmbh/remote-senior-new-business-manager-suisse-romande-saas-iot-genf-482689",
-      "description": "Tu veux donner du sens à ton travail commercial et contribuer à une mission à fort impact ? Tu parles couramment français et allemand et tu aimes conquérir de nouveaux clients ? Rejoins nous et participe activement au développement du marché suisse. Notre client réinvente la gestion du stationnement grâce à la reconnaissance automatique des plaques d’immatriculation, à une solution cloud et à des solutions de paiement digitales. Déjà présent sur plus de 500 sites dans la région DACH , le système poursuit aujourd’hui son expansion en Suisse. En tant que (Senior) New Business Manager (h/f/d) , tu identifies de nouvelles opportunités commerciale",
-      "posted_at": 1796452295,
-      "tags": [
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 28,
-      "match_reason": "Relevant keywords: git",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "📈 (Senior) New Business Manager (h/f/d) | Suisse Romande ⚡ SaaS & IoT",
-      "company": "ANGEHEUERT GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.ch/jobs/companies/angeheuert-gmbh/remote-senior-new-business-manager-suisse-romande-saas-iot-lausanne-485576",
-      "description": "Tu veux donner du sens à ton travail commercial et contribuer à une mission à fort impact ? Tu parles couramment français et allemand et tu aimes conquérir de nouveaux clients ? Rejoins nous et participe activement au développement du marché suisse. Notre client réinvente la gestion du stationnement grâce à la reconnaissance automatique des plaques d’immatriculation, à une solution cloud et à des solutions de paiement digitales. Déjà présent sur plus de 500 sites dans la région DACH , le système poursuit aujourd’hui son expansion en Suisse. En tant que (Senior) New Business Manager (h/f/d) , tu identifies de nouvelles opportunités commerciale",
-      "posted_at": 1796452295,
-      "tags": [
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 28,
-      "match_reason": "Relevant keywords: git",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "📈 (Senior) New Business Manager (h/f/d) | Suisse Romande ⚡ SaaS & IoT",
-      "company": "ANGEHEUERT GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.ch/jobs/companies/angeheuert-gmbh/remote-senior-new-business-manager-suisse-romande-saas-iot-neuchatel-88490",
       "description": "Tu veux donner du sens à ton travail commercial et contribuer à une mission à fort impact ? Tu parles couramment français et allemand et tu aimes conquérir de nouveaux clients ? Rejoins nous et participe activement au développement du marché suisse. Notre client réinvente la gestion du stationnement grâce à la reconnaissance automatique des plaques d’immatriculation, à une solution cloud et à des solutions de paiement digitales. Déjà présent sur plus de 500 sites dans la région DACH , le système poursuit aujourd’hui son expansion en Suisse. En tant que (Senior) New Business Manager (h/f/d) , tu identifies de nouvelles opportunités commerciale",
       "posted_at": 1796452295,
       "tags": [
