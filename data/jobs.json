@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-08T11:27:44.914960+00:00",
+  "updated_at": "2026-12-08T22:45:44.352607+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,87 +8,56 @@
   ],
   "jobs": [
     {
-      "title": "AI Solution Architect (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-50126",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Cluster Environment, Transportation & Energy. DEINE MISSION Als AI Solution Architect (m/w/d) gestaltest Du die KI-/ML-Gesamtarchitektur für komplexe Enterprise-Umgebungen in der Cloud mit Schwerpunkt Microsoft Azure. Du",
-      "posted_at": 1796722274,
+      "title": "Customer Success Manager (m/w/d) eNoVA-Editor",
+      "company": "N12h Digital GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/n12h-digital-gmbh/customer-success-manager-enova-editor-berlin-195200",
+      "description": "Über N12h Digital GmbH Wir sind die N12h GmbH aus Stuttgart und machen Verwaltungen, Hochschulen und Unternehmen digitaler. Wir beraten, unterstützen im Betrieb, schulen und bauen Lösungen mit formcycle und n8n - und nun den eNoVA-Editor. Über den Job Das eNoVA-Gesetz (BGBl. I 2026 Nr. 192) macht den Austausch zwischen Notariaten und Verwaltung elektronisch. Ab dem 1. Januar 2027 gilt das auch für Gemeinden und Behörden: Ersuchen etwa zum gemeindlichen Vorkaufsrecht kommen als strukturierte Nachricht über das besondere elektronische Behördenpostfach (beBPo), und die Antwort geht auf demselben Weg zurück. Für Kommunen heißt das: Es braucht ein",
+      "posted_at": 1796738467,
       "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
+        "Remote",
+        "Customer Service"
       ],
       "experience": "Check listing",
       "score": 58,
-      "match_reason": "Relevant keywords: azure, git",
+      "match_reason": "Relevant keywords: git, sre",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
     {
-      "title": "Director Consulting Public Sector (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-director-consulting-public-sector-karlsruhe-50348",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Sales. DEINE MISSION Als Director Consulting Public Sector (m/w/d) verantwortest Du komplexe Beratungsmandate im öffentlichen Sektor von der strategischen Konzeption bis zur erfolgreichen Umsetzung. Dabei verbindest",
-      "posted_at": 1796722274,
+      "title": "Freelance German-Speaking Usability Test Moderator",
+      "company": "Global App Testing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/global-app-testing/freelance-german-speaking-usability-test-moderator-berlin-235273",
+      "description": "About Global App Testing Global App Testing provides on-demand crowdtesting by combining automation and intelligent crowdsourcing with over 60,000 professional testers across 150+ countries. Leading brands rely on this approach for fast and accurate test results with an impact-first quality focus. What you will do You'll moderate remote usability tests in German. That means guiding participants through app tasks and recording their feedback. Your work will include: Running one-on-one moderated sessions with screen recording and the think-aloud method Guiding participants through a set script on pre-release builds of a mobile app (iOS and Andr",
+      "posted_at": 1796742068,
       "tags": [
-        "Core Cluster Sales",
-        "Remote"
+        "Remote",
+        "Media",
+        "Screen and Web Design"
       ],
       "experience": "Check listing",
       "score": 53,
-      "match_reason": "Relevant keywords: git",
+      "match_reason": "Relevant keywords: testing",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
     {
-      "title": "Fullstack-Softwareentwickler (m/w/d)",
-      "company": "Lippe Personal GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/lippe-personal-gmbh/remote-fullstack-softwareentwickler-dusseldorf-352356",
-      "description": "Wir suchen jemanden, der wirklich mitbaut. Lippe Personal ist seit 2017 auf einen Markt spezialisiert, der gerade unter Druck steht: Arztpraxen, Zahnarztpraxen, Physiotherapeuten und Apotheken in Deutschland finden kaum noch qualifiziertes Personal. Der Fachkräftemangel ist real, die Digitalisierung in diesem Bereich steckt noch in den Kinderschuhen, und die Lösungen, die es heute gibt, sind nicht für die Nutzer gebaut, die sie eigentlich brauchen. Das wollen wir ändern. Wir bauen gerade eine digitale Plattform auf, die den medizinischen Arbeitsmarkt im DACH-Raum neu strukturiert. Datengetrieben, mobil-first, mit einem klaren Fokus auf echten",
-      "posted_at": 1796722272,
+      "title": "Microsoft Principle Project Manager (m/w/d)",
+      "company": "mi.ro Personalvermittlung",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/microsoft-principle-project-manager-berlin-436251",
+      "description": "Krisenprojekte | Microsoft-Technologien | Turnaround-Management Hier übernehmen Sie Verantwortung für strategisch wichtige Microsoft-Großprojekte, die aus dem Takt geraten sind – und bringen sie mit Ihrer Erfahrung, Führungskraft und klarem Kurs zurück auf Erfolgsspur. Aufgaben Sie übernehmen, wenn andere nicht mehr weiterwissen – speziell bei Microsoft-Projekten. In dieser Rolle tragen Sie Verantwortung für strategisch wichtige Microsoftprojekte wie Azure-Migrationen, M365-Rollouts, Dynamics-Implementierungen oder hybride Cloud-Architekturen – genau dann, wenn sie ins Stocken geraten. Als erfahrener Principle Project Manager mit technischem ",
+      "posted_at": 1796743855,
       "tags": [
-        "Remote"
+        "Remote",
+        "Project Management"
       ],
       "experience": "Check listing",
       "score": 53,
-      "match_reason": "Relevant keywords: git",
+      "match_reason": "Relevant keywords: azure",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
-    },
-    {
-      "title": "Infrastructure Security Engineer - Australia",
-      "company": "Nexgencloud",
-      "location": "Australia - Remote, Quebec, QC, Canada",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nexgencloud/remote-infrastructure-security-engineer-australia-155871",
-      "description": "<p></p> <p>&nbsp;</p> <p><strong>ABOUT NEXGEN CLOUD</strong></p> <p>NexGen Cloud is a fast-growing GPU cloud and AI infrastructure business. We're the company behind Hyperstack — a self-serve, on-demand cloud platform built for high-performance AI, HPC, and compute-heavy workloads. Powered by 100% renewable energy and NVIDIA architecture, Hyperstack gives teams from AI startups to enterprise the compute they need, without the cost or complexity of legacy cloud.</p> <p>We move fast, solve hard problems, and build things that matter. If you want ownership, real impact, and a front-row seat to one of the most consequential infrastructure shifts ",
-      "posted_at": 1796702122,
-      "tags": [
-        "Infrastructure"
-      ],
-      "experience": "Check listing",
-      "score": 48,
-      "match_reason": "Relevant keywords: role-family match",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": false
-    },
-    {
-      "title": "Infrastructure Security Engineer - Canada",
-      "company": "Nexgencloud",
-      "location": "Australia - Remote, Quebec, QC, Canada",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nexgencloud/remote-infrastructure-security-engineer-canada-169219",
-      "description": "<p>&nbsp;</p> <p><strong>ABOUT NEXGEN CLOUD</strong></p> <p>NexGen Cloud is a fast-growing GPU cloud and AI infrastructure business. We're the company behind Hyperstack — a self-serve, on-demand cloud platform built for high-performance AI, HPC, and compute-heavy workloads. Powered by 100% renewable energy and NVIDIA architecture, Hyperstack gives teams from AI startups to enterprise the compute they need, without the cost or complexity of legacy cloud.</p> <p>We move fast, solve hard problems, and build things that matter. If you want ownership, real impact, and a front-row seat to one of the most consequential infrastructure shifts of the d",
-      "posted_at": 1796702122,
-      "tags": [
-        "Infrastructure"
-      ],
-      "experience": "Check listing",
-      "score": 48,
-      "match_reason": "Relevant keywords: role-family match",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": false
     },
     {
       "title": "Full-Stack Developer",
@@ -107,53 +76,37 @@
       "remote": true
     },
     {
-      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-369444",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Healthcare. DEINE MISSION Für den Ausbau unserer Healthcare-Aktivitäten suchen wir eine erfahrene Persönlichkeit mit tiefem Verständnis der gesetzlichen Krankenversicherung (GKV), ausgeprägter Architektur-Expert",
-      "posted_at": 1796722274,
+      "title": "Senior IT-Projectmanager (all genders): Microsoft-Großprojekte",
+      "company": "mi.ro Personalvermittlung",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/senior-it-projectmanager-all-genders-microsoft-grossprojekte-berlin-300417",
+      "description": "Diese Position ist weit mehr als klassische Projektleitung. Hier übernehmen Sie die eigenständige Gesamtverantwortung für strategisch bedeutende Microsoft-Großprojekte. Mit Ihrer Erfahrung, ausgeprägten Führungskompetenz und einem souveränen Blick für das Wesentliche steuern Sie komplexe Vorhaben selbstbestimmt und konsequent zum Erfolg. Sie übernehmen, wenn andere nicht mehr weiterwissen im Microsoft Ökosystem. In dieser Rolle tragen Sie Verantwortung für strategisch wichtige Microsoft-Initiativen wie Azure-Migrationen, M365-Rollouts, Dynamics-Implementierungen oder hybride Cloud-Architekturen – genau dann, wenn sie ins Stocken geraten. Als ",
+      "posted_at": 1796743855,
       "tags": [
-        "Customer Cluster Healthcare",
-        "Remote"
+        "Remote",
+        "Project Management"
       ],
       "experience": "Check listing",
       "score": 28,
-      "match_reason": "Relevant keywords: git",
+      "match_reason": "Relevant keywords: azure",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
     {
-      "title": "Senior Oracle Data Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-364907",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance. DEINE MISSION Als Senior Oracle Data Engineer (m/w/d) übernimmst du fachliche Verantwortung für anspruchsvolle Datenbanklösungen und gestaltest performante, sichere Anwendungen auf Basis von Oracle-Tech",
-      "posted_at": 1796722274,
+      "title": "Senior SAP BTP Cloud Solution Architect (m/w/d)",
+      "company": "mi.ro Personalvermittlung",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/senior-sap-btp-cloud-solution-architect-berlin-90586",
+      "description": "Ihre Aufgaben - SAP BTP Solution Architect In dieser anspruchsvollen und vielseitigen Position übernehmen Sie eine zentrale Rolle bei der Konzeption, Gestaltung und Umsetzung zukunftsorientierter Software- und Lösungsarchitekturen. Als erfahrener SAP BTP Solutions Architect treiben Sie innovative Architekturansätze maßgeblich voran und gestalten aktiv die digitale Transformation in verschiedensten Kundenprojekten. Dabei entwickeln Sie auf Basis bestehender Geschäftsprozesse und individueller Kundenanforderungen ganzheitliche Cloud-Architekturen und integrieren diese nahtlos in komplexe Enterprise-Systemlandschaften. Im Mittelpunkt steht dabei",
+      "posted_at": 1796745670,
       "tags": [
-        "Customer Cluster Finance",
-        "Remote"
+        "Remote",
+        "SAP/ERP Consulting",
+        "Development"
       ],
       "experience": "Check listing",
       "score": 28,
       "match_reason": "Relevant keywords: git",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Senior Sales Executive",
-      "company": "Nomios",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nomios/remote-senior-sales-executive-scotland-103807",
-      "description": "Location This role offers flexibility to work remotely, with occasional client site visits and sales events. Alternatively, you can choose a hybrid arrangement and work from our offices in Glasgow or Manchester if preferred. Why join Dionach by Nomios? Since being acquired by Nomios in late 2024, Dionach by Nomios has continued its dynamic growth as a leading information security company. Specializing in penetration testing and information assurance services, we offer an incredible opportunity to be part of an experienced team, build your skills, and grow professionally. We value collaboration, curiosity, integrity and continuous learning. We",
-      "posted_at": 1796700676,
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 28,
-      "match_reason": "Relevant keywords: testing",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     }
