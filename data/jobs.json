@@ -1,40 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-07T10:42:35.793929+00:00",
+  "updated_at": "2026-12-08T00:10:19.175318+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
     "Remotive remote API"
   ],
   "jobs": [
-    {
-      "title": "Sales Executive - Software Immobilienverwaltung - 100% Remote",
-      "company": "Impower",
-      "location": "Remote Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/impower/sales-executive-software-immobilienverwaltung-100-remote-434501",
-      "description": "Introduction Wir suchen jemanden mit Erfahrung in der Immobilienverwaltung, Hausverwaltung, WEG-Verwaltung, Mietverwaltung, Wohnungswirtschaft, im Property Management oder in einem vergleichbaren immobiliennahen Umfeld Arbeitsmodell: 100 % remote in Deutschland Bei Impower entwickeln wir die Zukunft der Immobilienverwaltung – einfach, schnell und digital. Über 100.000 Menschen verwalten mehr als 12 Millionen Wohnungen mit Prozessen, die oft noch manuell, komplex und zeitaufwendig sind. Wir unterstützen Hausverwaltungen dabei, diese Abläufe Schritt für Schritt zuverlässig zu digitalisieren – mit klaren Strukturen, moderner Software und echtem ",
-      "posted_at": 1796613183,
-      "tags": [],
-      "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: git",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": false
-    },
-    {
-      "title": "Sales Executive - Software Real Estate - 100% Remote",
-      "company": "Impower",
-      "location": "Remote Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/impower/sales-executive-software-real-estate-100-remote-275063",
-      "description": "Introduction Wir suchen jemanden mit Erfahrung in der Immobilienverwaltung, Hausverwaltung, WEG-Verwaltung, Mietverwaltung, Wohnungswirtschaft, im Property Management oder in einem vergleichbaren immobiliennahen Umfeld Standort: Deutschland Ost (Bsp: Berlin/Leipzig) Arbeitsmodell: 100 % remote in Deutschland Bei Impower entwickeln wir die Zukunft der Immobilienverwaltung – einfach, schnell und digital. Über 100.000 Menschen verwalten mehr als 12 Millionen Wohnungen mit Prozessen, die oft noch manuell, komplex und zeitaufwendig sind. Wir unterstützen Hausverwaltungen dabei, diese Abläufe Schritt für Schritt zuverlässig zu digitalisieren – mit ",
-      "posted_at": 1796613183,
-      "tags": [],
-      "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: git",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": false
-    },
     {
       "title": "Full-Stack Developer",
       "company": "Fluence International, Inc.",
@@ -48,6 +20,23 @@
       "experience": "Check listing",
       "score": 28,
       "match_reason": "Relevant keywords: aws",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Senior Platform Engineer (m/w/d)",
+      "company": "Recare Deutschland GmbH",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-platform-engineer-berlin-253135",
+      "description": "As one of the leading German HealthTech companies, we are reshaping discharge management – technology-driven, patient-centered, and free from bureaucracy. In addition to our market-leading SaaS platform, we develop AI solutions that radically simplify processes in hospitals and for aftercare providers, relieve healthcare professionals, and refocus attention on patients. Today, we already connect two-thirds of all German hospitals with over 650 rehabilitation clinics and 25,000 nursing and homecare providers. With currently around 100 employees, we continue to grow – and we are looking for people with character who want to help us improve the ",
+      "posted_at": 1796668288,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 15,
+      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     }
