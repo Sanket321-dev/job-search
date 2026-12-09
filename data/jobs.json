@@ -1,64 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-08T22:45:44.352607+00:00",
+  "updated_at": "2026-12-09T07:18:55.047246+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
     "Remotive remote API"
   ],
   "jobs": [
-    {
-      "title": "Customer Success Manager (m/w/d) eNoVA-Editor",
-      "company": "N12h Digital GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/n12h-digital-gmbh/customer-success-manager-enova-editor-berlin-195200",
-      "description": "Über N12h Digital GmbH Wir sind die N12h GmbH aus Stuttgart und machen Verwaltungen, Hochschulen und Unternehmen digitaler. Wir beraten, unterstützen im Betrieb, schulen und bauen Lösungen mit formcycle und n8n - und nun den eNoVA-Editor. Über den Job Das eNoVA-Gesetz (BGBl. I 2026 Nr. 192) macht den Austausch zwischen Notariaten und Verwaltung elektronisch. Ab dem 1. Januar 2027 gilt das auch für Gemeinden und Behörden: Ersuchen etwa zum gemeindlichen Vorkaufsrecht kommen als strukturierte Nachricht über das besondere elektronische Behördenpostfach (beBPo), und die Antwort geht auf demselben Weg zurück. Für Kommunen heißt das: Es braucht ein",
-      "posted_at": 1796738467,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "experience": "Check listing",
-      "score": 58,
-      "match_reason": "Relevant keywords: git, sre",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Freelance German-Speaking Usability Test Moderator",
-      "company": "Global App Testing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/global-app-testing/freelance-german-speaking-usability-test-moderator-berlin-235273",
-      "description": "About Global App Testing Global App Testing provides on-demand crowdtesting by combining automation and intelligent crowdsourcing with over 60,000 professional testers across 150+ countries. Leading brands rely on this approach for fast and accurate test results with an impact-first quality focus. What you will do You'll moderate remote usability tests in German. That means guiding participants through app tasks and recording their feedback. Your work will include: Running one-on-one moderated sessions with screen recording and the think-aloud method Guiding participants through a set script on pre-release builds of a mobile app (iOS and Andr",
-      "posted_at": 1796742068,
-      "tags": [
-        "Remote",
-        "Media",
-        "Screen and Web Design"
-      ],
-      "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: testing",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Microsoft Principle Project Manager (m/w/d)",
-      "company": "mi.ro Personalvermittlung",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/microsoft-principle-project-manager-berlin-436251",
-      "description": "Krisenprojekte | Microsoft-Technologien | Turnaround-Management Hier übernehmen Sie Verantwortung für strategisch wichtige Microsoft-Großprojekte, die aus dem Takt geraten sind – und bringen sie mit Ihrer Erfahrung, Führungskraft und klarem Kurs zurück auf Erfolgsspur. Aufgaben Sie übernehmen, wenn andere nicht mehr weiterwissen – speziell bei Microsoft-Projekten. In dieser Rolle tragen Sie Verantwortung für strategisch wichtige Microsoftprojekte wie Azure-Migrationen, M365-Rollouts, Dynamics-Implementierungen oder hybride Cloud-Architekturen – genau dann, wenn sie ins Stocken geraten. Als erfahrener Principle Project Manager mit technischem ",
-      "posted_at": 1796743855,
-      "tags": [
-        "Remote",
-        "Project Management"
-      ],
-      "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: azure",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
     {
       "title": "Full-Stack Developer",
       "company": "Fluence International, Inc.",
@@ -72,41 +20,6 @@
       "experience": "Check listing",
       "score": 28,
       "match_reason": "Relevant keywords: aws",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Senior IT-Projectmanager (all genders): Microsoft-Großprojekte",
-      "company": "mi.ro Personalvermittlung",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/senior-it-projectmanager-all-genders-microsoft-grossprojekte-berlin-300417",
-      "description": "Diese Position ist weit mehr als klassische Projektleitung. Hier übernehmen Sie die eigenständige Gesamtverantwortung für strategisch bedeutende Microsoft-Großprojekte. Mit Ihrer Erfahrung, ausgeprägten Führungskompetenz und einem souveränen Blick für das Wesentliche steuern Sie komplexe Vorhaben selbstbestimmt und konsequent zum Erfolg. Sie übernehmen, wenn andere nicht mehr weiterwissen im Microsoft Ökosystem. In dieser Rolle tragen Sie Verantwortung für strategisch wichtige Microsoft-Initiativen wie Azure-Migrationen, M365-Rollouts, Dynamics-Implementierungen oder hybride Cloud-Architekturen – genau dann, wenn sie ins Stocken geraten. Als ",
-      "posted_at": 1796743855,
-      "tags": [
-        "Remote",
-        "Project Management"
-      ],
-      "experience": "Check listing",
-      "score": 28,
-      "match_reason": "Relevant keywords: azure",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Senior SAP BTP Cloud Solution Architect (m/w/d)",
-      "company": "mi.ro Personalvermittlung",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/senior-sap-btp-cloud-solution-architect-berlin-90586",
-      "description": "Ihre Aufgaben - SAP BTP Solution Architect In dieser anspruchsvollen und vielseitigen Position übernehmen Sie eine zentrale Rolle bei der Konzeption, Gestaltung und Umsetzung zukunftsorientierter Software- und Lösungsarchitekturen. Als erfahrener SAP BTP Solutions Architect treiben Sie innovative Architekturansätze maßgeblich voran und gestalten aktiv die digitale Transformation in verschiedensten Kundenprojekten. Dabei entwickeln Sie auf Basis bestehender Geschäftsprozesse und individueller Kundenanforderungen ganzheitliche Cloud-Architekturen und integrieren diese nahtlos in komplexe Enterprise-Systemlandschaften. Im Mittelpunkt steht dabei",
-      "posted_at": 1796745670,
-      "tags": [
-        "Remote",
-        "SAP/ERP Consulting",
-        "Development"
-      ],
-      "experience": "Check listing",
-      "score": 28,
-      "match_reason": "Relevant keywords: git",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     }
