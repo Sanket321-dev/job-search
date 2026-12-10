@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-09T22:54:16.167243+00:00",
+  "updated_at": "2026-12-10T10:56:38.487176+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -42,19 +42,19 @@
       "remote": true
     },
     {
-      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-344524",
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d). Projektstandort: deutschlandweit Zeitraum: 1. Januar bis 31. Dezember 2027, Verlängerung möglich Arbeitsmix: 90% Remote (nur in Deutschland möglich) Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, eine sichere Software ",
-      "posted_at": 1796853095,
+      "title": "Senior Sales Development Representative DACH",
+      "company": "N2JSoft",
+      "location": "Poste à distance",
+      "url": "https://www.arbeitnow.com/jobs/companies/n2jsoft/remote-senior-sales-development-representative-dach-koln-114471",
+      "description": "N2JSoft ist ein schnell wachsendes, französisches B2B-SaaS-Fintech . Über 220 Mitarbeiter treiben die Digitalisierung von Finanzprozessen voran. Mit über 20.000 Kunden und mehr als 1 Million Nutzern in 98 Ländern ist unsere innovative Lösung N2F auf dem europäischen Markt bestens etabliert. N2F ist eine umfassende Lösung für das Management und die Kontrolle von Geschäftsausgaben (Reisekosten- und Spesenabrechnungen sowie Firmenkarten, Eingangsrechnungen und Budgetverwaltung), alles in einer einfachen, intuitiven und vollständig vernetzten Benutzeroberfläche (Web- und Mobile-App). Unser dynamisches und freundliches Team stellt den Menschen in ",
+      "posted_at": 1796862690,
       "tags": [
-        "Customer Cluster Defense & Public Security",
+        "Marketing",
         "Remote"
       ],
       "experience": "Check listing",
-      "score": 48,
-      "match_reason": "Relevant keywords: role-family match",
+      "score": 33,
+      "match_reason": "Relevant keywords: git, sre",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
