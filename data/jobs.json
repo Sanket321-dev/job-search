@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-11T21:33:31.533287+00:00",
+  "updated_at": "2026-12-12T11:35:53.384637+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,72 +8,35 @@
   ],
   "jobs": [
     {
-      "title": "DevOps Engineer (m/f/d)",
-      "company": "Alphapet Ventures GmbH",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-167817",
-      "description": "Join our team Permanent, full-time, remote in Germany (or Munich) Your contribution to more healthy bowls . Behind every full bowl stands technology that works. You keep ERP, B2B shop and GitLab stable and secure. You work independently and closely with developers and our warehouses in Leipzig and Belgium. Your responsibilities You are responsible for the stable operation of our internal application systems (ERP, B2B shop, GitLab and many more) in the cloud , and you are the first point of contact for infrastructure and operations You independently develop our CI/CD pipelines further and build a standard path that enables development teams to",
-      "posted_at": 1797006649,
+      "title": "Java / Neo4j Entwickler (m/w/d) | HR SaaS | Full Remote in DE",
+      "company": "Kooku",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/kooku/java-neo4j-entwickler-hr-saas-full-remote-in-de-germany-49337",
+      "description": "Die Gesellschaft für innovative Personalwirtschaftssysteme mbH ist ein führender Softwarehersteller für staatliche, öffentliche und soziale Arbeitgeber, in Deutschland. Unser Produkt KIDICAP® ist seit 40 Jahren auf dem Markt und wird heute von rund 25.000 Organisationen als Cloud Service genutzt. KIDICAP® bildet eine moderne Web-APP-Plattform für alle Bereiche des Human Capital Managements und alle Unternehmensgrößen. Wir beschäftigen rund 200 Mitarbeiter:innen und wachsen weiter. Zur Verstärkung unserer Entwicklungs-Teams suchen wir ab sofort eine(n): Java / Neo4j Entwickler (m/w/d) Arbeitsorte: Remote (Deutschland) oder Offenbach am Main od",
+      "posted_at": 1797034811,
       "tags": [
-        "Remote",
-        "System and Network Administration"
-      ],
-      "experience": "Early career mentioned",
-      "score": 80,
-      "match_reason": "Relevant keywords: git, ci/cd, network, devops",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "DevOps Engineer (m/w/d)",
-      "company": "Alphapet Ventures GmbH",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-486939",
-      "description": "Werde Teil unseres Teams Festanstellung, unbefristet, Vollzeit, Remote in Deutschland (oder München) Dein Beitrag zu mehr gesunden Näpfen . Hinter jedem gefüllten Napf steckt Technik, die funktioniert. Du hältst ERP, B2B-Shop und GitLab stabil und sicher. Dabei arbeitest du eigenständig und eng mit Entwickler:innen und unseren Lagern in Leipzig und Belgien zusammen. Deine Aufgaben Du verantwortest den stabilen Betrieb unserer internen Anwendungssysteme (ERP, B2B-Shop, GitLab u. v. m.) in der Cloud und bist die erste Ansprechperson für Infrastruktur und Betrieb Du entwickelst unsere CI/CD-Pipelines eigenständig weiter und baust einen Standardw",
-      "posted_at": 1797006649,
-      "tags": [
-        "Remote",
-        "System and Network Administration"
-      ],
-      "experience": "Early career mentioned",
-      "score": 80,
-      "match_reason": "Relevant keywords: git, ci/cd, network, devops",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "(ISTQB) Softwaretester / QA Engineer / Test Engineering Manager • Web-Fokus • Remote (D/AT) *",
-      "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-softwaretester-qa-engineer-test-engineering-manager-web-fokus-remote-d-at-berlin-175462",
-      "description": "Du übersetzt fachliche Anforderungen in durchdachte Testfälle und dokumentierst Fehler so, dass Entwicklungsteams direkt damit arbeiten können. Dein Schwerpunkt liegt im fachlichen Systemtest von Webanwendungen. Der erste Einsatz ist in einem laufenden Projekt bei einem Energieversorger vorgesehen. Darüber hinaus bringst du deine Erfahrung in unterschiedliche Kundenprojekte ein. Dabei übernimmst du folgende Aufgaben: Du leitest eigenständig Testfälle aus Fachkonzepten ab und baust passende Testdaten auf. Du prüfst fachliche Funktionen, Browserkompatibilität, Responsivität und Barrierefreiheit. Du dokumentierst Fehler reproduzierbar, hältst Ti",
-      "posted_at": 1797006649,
-      "tags": [
-        "Remote",
-        "Quality Assurance",
-        "Inspection"
-      ],
-      "experience": "Check listing",
-      "score": 58,
-      "match_reason": "Relevant keywords: git, qa",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Account Executive - German Speaking (Fully Remote)",
-      "company": "Soracom",
-      "location": "Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/soracom/account-executive-german-speaking-fully-remote-netherlands-378505",
-      "description": "About Soracom At Soracom, our mission is Making Things Happen for a world that works together . We believe technologies such as connectivity, cloud and AI have the power to transform industries, enable innovation, and help businesses solve real-world challenges. From startups launching their first connected product to global enterprises managing millions of devices, we empower our customers to bring their ideas to life. With remote teams across Japan, the US, and Europe, Soracom continues to expand its global team to keep pace with the company's rapid growth. We are an Equal Opportunity Employer and take pride in the diversity of our employee",
-      "posted_at": 1797016810,
-      "tags": [
-        "Sales",
-        "Information Technology and Services",
-        "EU/UK Sales",
+        "Gesellschaft für innovative Personalwirtschaftssysteme mbH",
         "Remote"
       ],
       "experience": "Check listing",
       "score": 48,
+      "match_reason": "Relevant keywords: role-family match",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Site Reliability Engineer (m/w/d)",
+      "company": "Recare Deutschland GmbH",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-site-reliability-engineer-berlin-281565",
+      "description": "As one of the leading German HealthTech companies, we are reshaping discharge management – technology-driven, patient-centered, and free from bureaucracy. In addition to our market-leading SaaS platform, we develop AI solutions that radically simplify processes in hospitals and for aftercare providers, relieve healthcare professionals, and refocus attention on patients. Today, we already connect two-thirds of all German hospitals with over 650 rehabilitation clinics and 25,000 nursing and homecare providers. With currently around 140 employees, we continue to grow – and we are looking for people with character who want to help us improve the ",
+      "posted_at": 1797067877,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 40,
       "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
