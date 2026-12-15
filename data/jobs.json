@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-14T08:21:38.808434+00:00",
+  "updated_at": "2026-12-15T05:51:43.205233+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,20 +8,47 @@
   ],
   "jobs": [
     {
-      "title": "Business Development Manager - Data Centre & Cloud Infrastructure",
-      "company": "Huzzle",
-      "location": "Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/huzzle/remote-business-development-manager-data-centre-cloud-infrastructure-netherlands-495494",
-      "description": "About Huzzle At Huzzle, we connect exceptional talent with top opportunities at leading companies across the UK, US, Canada, Europe, and Australia. Our clients include fast-growing startups, digital agencies, SaaS companies, and tech-enabled businesses across industries such as MarTech, FinTech, EdTech, and eCommerce. Unlike traditional outsourcing agencies, we place you directly with innovative companies where you become a valued member of the team. About the company Our client is an international IT infrastructure services company specialising in data centre, colocation, hosting and network services. The business is looking for a commercial",
-      "posted_at": 1797070823,
+      "title": "DevOps Engineer (m/w/d) KI-Plattform | Öffentlicher Sektor | 100 % remote in Deutschland",
+      "company": "ACT DIGITAL Deutschland GmbH",
+      "location": "Remote (Deutschland)",
+      "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-ki-plattform-offentlicher-sektor-100-remote-in-deutschland-452511",
+      "description": "Wir bei act digital sind Full-Service-IT-Dienstleister und arbeiten über einen großen Rahmenvertrag für den öffentlichen Sektor. Auf einer zentralen KI-Plattform der Bundesverwaltung nutzen Behörden generative KI-Anwendungen in einer sicheren Umgebung. Für 2027 suchen wir zwei DevOps Engineers, die das Plattformteam verstärken. Du sorgst dafür, dass KI-Anwendungen automatisiert, sicher und skalierbar bereitgestellt und betrieben werden. Eckdaten: Start: 2027, frühestmöglich Anstellung: Vollzeit, unbefristete Festanstellung Arbeitsort: 100 % remote innerhalb Deutschlands, einzelne Termine vor Ort möglich Sprache: Deutsch fließend (mindestens C",
+      "posted_at": 1797304368,
       "tags": [
-        "Sales",
-        "Internet",
-        "Remote"
+        "DevOps",
+        "Terraform",
+        "Kubernetes",
+        "OpenShift",
+        "KI-Plattform",
+        "CI/CD-Pipelines",
+        "OpenTofu",
+        "Ansible"
       ],
-      "experience": "Early career mentioned",
-      "score": 70,
-      "match_reason": "Relevant keywords: git, network",
+      "experience": "Check listing",
+      "score": 68,
+      "match_reason": "Relevant keywords: terraform, git, ci/cd, devops",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "DevOps Engineer (m/w/d) Kubernetes & OpenShift Betrieb | Öffentlicher Sektor | 100 % remote in Deutschland",
+      "company": "ACT DIGITAL Deutschland GmbH",
+      "location": "Remote (Deutschland)",
+      "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-kubernetes-openshift-betrieb-offentlicher-sektor-100-remote-in-deutschland-363106",
+      "description": "Wir bei act digital sind Full-Service-IT-Dienstleister und arbeiten über einen großen Rahmenvertrag für den öffentlichen Sektor. Für den Betrieb einer geschäftskritischen Plattform der Bundesverwaltung bauen wir ab Januar 2027 ein eigenes Team aus fünf DevOps Engineers und einer Teamleitung auf. Du hältst eine produktive Kubernetes-Plattform stabil und sicher und gehst perspektivisch den Wechsel auf Red Hat OpenShift mit. Eckdaten: Start: ab Januar 2027, das Team wächst schrittweise Anstellung: Vollzeit, unbefristete Festanstellung Arbeitsort: 100 % remote innerhalb Deutschlands, einzelne Termine vor Ort möglich Servicezeiten: derzeit Mo–Fr, ",
+      "posted_at": 1797304368,
+      "tags": [
+        "DevOps",
+        "Terraform",
+        "Kubernetes",
+        "OpenShift",
+        "LI-Remote",
+        "Remote",
+        "remote germany"
+      ],
+      "experience": "Check listing",
+      "score": 68,
+      "match_reason": "Relevant keywords: terraform, git, red hat, devops",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
