@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-16T12:57:51.209553+00:00",
+  "updated_at": "2026-12-16T21:30:05.878075+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,120 +8,88 @@
   ],
   "jobs": [
     {
-      "title": "Director of Sales, Europe",
-      "company": "planetlabs",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/planetlabs/remote-director-of-sales-europe-463533",
-      "description": "<div class=\"content-intro\"><p><strong>Welcome to Planet. We believe in using space to help life on Earth.</strong></p> <p>Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one.</p> <p>Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles.</",
-      "posted_at": 1797414921,
-      "tags": [
-        "Sales Manager"
-      ],
-      "experience": "Check listing",
-      "score": 48,
-      "match_reason": "Relevant keywords: role-family match",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Director of Sales, Europe",
-      "company": "planetlabs",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/planetlabs/remote-director-of-sales-europe-144133",
-      "description": "<div class=\"content-intro\"><p><strong>Welcome to Planet. We believe in using space to help life on Earth.</strong></p> <p>Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one.</p> <p>Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles.</",
-      "posted_at": 1797414921,
-      "tags": [
-        "Sales Manager"
-      ],
-      "experience": "Check listing",
-      "score": 48,
-      "match_reason": "Relevant keywords: role-family match",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Freelance DevOps Engineer, Drupal Hosting and CI/CD (m/f/d), part-time, remote",
-      "company": "B-works",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-devops-engineer-drupal-hosting-and-ci-cd-part-time-remote-berlin-69098",
-      "description": "The project B-works is a Swiss digital agency focused on Drupal, founded in 2016 and based in Cham. We build, migrate and operate websites for organisations in the public and private sector, among them Kantonsspital Baden. We are bidding for a multi-year contract with a public-sector client in the EU: the one-to-one rebuild of a large website in Drupal, the full content migration from the existing CMS, and support for up to four years. For this project we are putting together a team of five: back-end lead, back-end developer, front-end developer, tester and operations engineer. Project lead and all client communication sit with B-works. Scale",
-      "posted_at": 1797415255,
+      "title": "DevOps Engineer (m/f/d)",
+      "company": "Alphapet Ventures GmbH",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-354506",
+      "description": "Join our team Permanent, full-time, remote in Germany (or Munich) Your contribution to more healthy bowls . Behind every full bowl stands technology that works. You keep ERP, B2B shop and GitLab stable and secure. You work independently and closely with developers and our warehouses in Leipzig and Belgium. Your responsibilities You are responsible for the stable operation of our internal application systems (ERP, B2B shop, GitLab and many more) in the cloud , and you are the first point of contact for infrastructure and operations You independently develop our CI/CD pipelines further and build a standard path that enables development teams to",
+      "posted_at": 1797429642,
       "tags": [
         "Remote",
         "System and Network Administration"
       ],
-      "experience": "Check listing",
-      "score": 48,
-      "match_reason": "Relevant keywords: git, ci/cd, network, support, devops",
+      "experience": "Early career mentioned",
+      "score": 80,
+      "match_reason": "Relevant keywords: git, ci/cd, network, devops",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
     {
-      "title": "Freelance QA Engineer, Drupal and Accessibility (m/f/d), part-time, remote",
-      "company": "B-works",
+      "title": "DevOps Engineer (m/w/d)",
+      "company": "Alphapet Ventures GmbH",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-345668",
+      "description": "Werde Teil unseres Teams Festanstellung, unbefristet, Vollzeit, Remote in Deutschland (oder München) Dein Beitrag zu mehr gesunden Näpfen . Hinter jedem gefüllten Napf steckt Technik, die funktioniert. Du hältst ERP, B2B-Shop und GitLab stabil und sicher. Dabei arbeitest du eigenständig und eng mit Entwickler:innen und unseren Lagern in Leipzig und Belgien zusammen. Deine Aufgaben Du verantwortest den stabilen Betrieb unserer internen Anwendungssysteme (ERP, B2B-Shop, GitLab u. v. m.) in der Cloud und bist die erste Ansprechperson für Infrastruktur und Betrieb Du entwickelst unsere CI/CD-Pipelines eigenständig weiter und baust einen Standardw",
+      "posted_at": 1797440449,
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "experience": "Early career mentioned",
+      "score": 80,
+      "match_reason": "Relevant keywords: git, ci/cd, network, devops",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "(ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus *",
+      "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-qa-engineer-drupal-and-accessibility-part-time-remote-berlin-15848",
-      "description": "The project B-works is a Swiss digital agency focused on Drupal, founded in 2016 and based in Cham. We build, migrate and operate websites for organisations in the public and private sector, among them Kantonsspital Baden. We are bidding for a multi-year contract with a public-sector client in the EU: the one-to-one rebuild of a large website in Drupal, the full content migration from the existing CMS, and support for up to four years. For this project we are putting together a team of five: back-end lead, back-end developer, front-end developer, tester and operations engineer. Project lead and all client communication sit with B-works. Scale",
-      "posted_at": 1797415255,
+      "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
+      "description": "Du übersetzt fachliche Anforderungen in durchdachte Testfälle und dokumentierst Fehler so, dass Entwicklungsteams direkt damit arbeiten können. Dein Schwerpunkt liegt im fachlichen Systemtest von Webanwendungen . Der erste Einsatz ist in einem laufenden Projekt bei einem Energieversorger vorgesehen. Darüber hinaus bringst du deine Erfahrung in unterschiedliche Kundenprojekte ein. Wichtig: Wir suchen gezielt Test-Engineers mit ISTQB Advanced Level Zertifizierung. Dabei übernimmst du folgende Aufgaben: Du leitest eigenständig Testfälle aus Fachkonzepten ab und baust passende Testdaten auf. Du prüfst fachliche Funktionen, Browserkompatibilität, ",
+      "posted_at": 1797438654,
       "tags": [
         "Remote",
         "Quality Assurance",
         "Inspection"
       ],
       "experience": "Check listing",
-      "score": 38,
-      "match_reason": "Relevant keywords: git, qa, support",
+      "score": 58,
+      "match_reason": "Relevant keywords: git, qa",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
     {
-      "title": "Freelance Drupal Back-end Developer, Migration (m/f/d), remote",
-      "company": "B-works",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-drupal-back-end-developer-migration-remote-berlin-247948",
-      "description": "The project B-works is a Swiss digital agency focused on Drupal, founded in 2016 and based in Cham. We build, migrate and operate websites for organisations in the public and private sector, among them Kantonsspital Baden. We are bidding for a multi-year contract with a public-sector client in the EU: the one-to-one rebuild of a large website in Drupal, the full content migration from the existing CMS, and support for up to four years. For this project we are putting together a team of five: back-end lead, back-end developer, front-end developer, tester and operations engineer. Project lead and all client communication sit with B-works. Scale",
-      "posted_at": 1797415254,
+      "title": "Werkstudent:in (m/w/d) Kundenservice, 100 % Homeoffice",
+      "company": "Nutrition-Plus GmbH",
+      "location": "Grafschaft",
+      "url": "https://www.arbeitnow.com/jobs/companies/nutrition-plus-gmbh/werkstudentin-kundenservice-100-homeoffice-grafschaft-379033",
+      "description": "Bei nutri+ glauben wir an eine Welt, in der Tiere respektiert werden und niemand zurückgelassen wird. Deshalb setzen wir uns nicht nur für hochwertige vegane Produkte ein, sondern engagieren uns aktiv für den Tierschutz. Unser Online-Shop wächst stetig und damit auch die Möglichkeiten, noch mehr zu bewegen. Zur Unterstützung unseres Teams suchen wir ab sofort eine zuverlässige und motivierte Werkstudent:in (m/w/d) im Bereich Kundenservice . Deine Mission Du arbeitest gerne strukturiert, behältst auch bei wiederkehrenden Aufgaben den Überblick und hast Freude daran, anderen freundlich und zuverlässig weiterzuhelfen? Dann unterstütze unser Team",
+      "posted_at": 1797431447,
       "tags": [
         "Remote",
-        "Web Development"
+        "Customer Service"
       ],
       "experience": "Check listing",
-      "score": 33,
-      "match_reason": "Relevant keywords: git, support",
+      "score": 48,
+      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
     {
-      "title": "Freelance Senior Drupal Back-end Lead (m/f/d), remote",
-      "company": "B-works",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-back-end-lead-remote-berlin-77577",
-      "description": "The project B-works is a Swiss digital agency focused on Drupal, founded in 2016 and based in Cham. We build, migrate and operate websites for organisations in the public and private sector, among them Kantonsspital Baden. We are bidding for a multi-year contract with a public-sector client in the EU: the one-to-one rebuild of a large website in Drupal, the full content migration from the existing CMS, and support for up to four years. For this project we are putting together a team of five: back-end lead, back-end developer, front-end developer, tester and operations engineer. Project lead and all client communication sit with B-works. Scale",
-      "posted_at": 1797417084,
+      "title": "Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote",
+      "company": "Sidekick Network GmbH & Co. KG",
+      "location": "Bonn",
+      "url": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
+      "description": "For a long-term EU cloud and edge infrastructure project, we are looking for an experienced Go / Kubernetes Platform Engineer to join an international engineering team. The project focuses on developing a distributed, provider-independent cloud platform, incl. multi-cloud orchestration, Kubernetes-native infrastructure automation, networking and federation across heterogeneous cloud and edge environments. We are looking for a hands-on software engineer with strong Kubernetes internals and operator development experience, rather than a traditional DevOps Engineer. Project details Start: January 2027 Initial duration: 6 months, extension option",
+      "posted_at": 1797435051,
       "tags": [
         "Remote",
-        "Web Development"
+        "Software Development"
       ],
-      "experience": "Check listing",
-      "score": 33,
-      "match_reason": "Relevant keywords: git, support",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Freelance Senior Drupal Front-end Developer (m/f/d), remote",
-      "company": "B-works",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-front-end-developer-remote-berlin-110898",
-      "description": "The project B-works is a Swiss digital agency focused on Drupal, founded in 2016 and based in Cham. We build, migrate and operate websites for organisations in the public and private sector, among them Kantonsspital Baden. We are bidding for a multi-year contract with a public-sector client in the EU: the one-to-one rebuild of a large website in Drupal, the full content migration from the existing CMS, and support for up to four years. For this project we are putting together a team of five: back-end lead, back-end developer, front-end developer, tester and operations engineer. Project lead and all client communication sit with B-works. Scale",
-      "posted_at": 1797415255,
-      "tags": [
-        "Remote",
-        "Web Development"
-      ],
-      "experience": "Check listing",
-      "score": 33,
-      "match_reason": "Relevant keywords: git, support",
+      "experience": "Early career mentioned",
+      "score": 45,
+      "match_reason": "Relevant keywords: network, devops",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
