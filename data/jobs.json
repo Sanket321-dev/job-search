@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-15T05:51:43.205233+00:00",
+  "updated_at": "2026-12-16T01:42:50.889674+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,64 +8,70 @@
   ],
   "jobs": [
     {
-      "title": "DevOps Engineer (m/w/d) KI-Plattform | Öffentlicher Sektor | 100 % remote in Deutschland",
-      "company": "ACT DIGITAL Deutschland GmbH",
-      "location": "Remote (Deutschland)",
-      "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-ki-plattform-offentlicher-sektor-100-remote-in-deutschland-452511",
-      "description": "Wir bei act digital sind Full-Service-IT-Dienstleister und arbeiten über einen großen Rahmenvertrag für den öffentlichen Sektor. Auf einer zentralen KI-Plattform der Bundesverwaltung nutzen Behörden generative KI-Anwendungen in einer sicheren Umgebung. Für 2027 suchen wir zwei DevOps Engineers, die das Plattformteam verstärken. Du sorgst dafür, dass KI-Anwendungen automatisiert, sicher und skalierbar bereitgestellt und betrieben werden. Eckdaten: Start: 2027, frühestmöglich Anstellung: Vollzeit, unbefristete Festanstellung Arbeitsort: 100 % remote innerhalb Deutschlands, einzelne Termine vor Ort möglich Sprache: Deutsch fließend (mindestens C",
-      "posted_at": 1797304368,
+      "title": "DevOps Engineer (m/f/d)",
+      "company": "Alphapet Ventures GmbH",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-448766",
+      "description": "Join our team Permanent, full-time, remote in Germany (or Munich) Your contribution to more healthy bowls . Behind every full bowl stands technology that works. You keep ERP, B2B shop and GitLab stable and secure. You work independently and closely with developers and our warehouses in Leipzig and Belgium. Your responsibilities You are responsible for the stable operation of our internal application systems (ERP, B2B shop, GitLab and many more) in the cloud , and you are the first point of contact for infrastructure and operations You independently develop our CI/CD pipelines further and build a standard path that enables development teams to",
+      "posted_at": 1797363037,
       "tags": [
-        "DevOps",
-        "Terraform",
-        "Kubernetes",
-        "OpenShift",
-        "KI-Plattform",
-        "CI/CD-Pipelines",
-        "OpenTofu",
-        "Ansible"
-      ],
-      "experience": "Check listing",
-      "score": 68,
-      "match_reason": "Relevant keywords: terraform, git, ci/cd, devops",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "DevOps Engineer (m/w/d) Kubernetes & OpenShift Betrieb | Öffentlicher Sektor | 100 % remote in Deutschland",
-      "company": "ACT DIGITAL Deutschland GmbH",
-      "location": "Remote (Deutschland)",
-      "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-kubernetes-openshift-betrieb-offentlicher-sektor-100-remote-in-deutschland-363106",
-      "description": "Wir bei act digital sind Full-Service-IT-Dienstleister und arbeiten über einen großen Rahmenvertrag für den öffentlichen Sektor. Für den Betrieb einer geschäftskritischen Plattform der Bundesverwaltung bauen wir ab Januar 2027 ein eigenes Team aus fünf DevOps Engineers und einer Teamleitung auf. Du hältst eine produktive Kubernetes-Plattform stabil und sicher und gehst perspektivisch den Wechsel auf Red Hat OpenShift mit. Eckdaten: Start: ab Januar 2027, das Team wächst schrittweise Anstellung: Vollzeit, unbefristete Festanstellung Arbeitsort: 100 % remote innerhalb Deutschlands, einzelne Termine vor Ort möglich Servicezeiten: derzeit Mo–Fr, ",
-      "posted_at": 1797304368,
-      "tags": [
-        "DevOps",
-        "Terraform",
-        "Kubernetes",
-        "OpenShift",
-        "LI-Remote",
         "Remote",
-        "remote germany"
+        "System and Network Administration"
       ],
-      "experience": "Check listing",
-      "score": 68,
-      "match_reason": "Relevant keywords: terraform, git, red hat, devops",
+      "experience": "Early career mentioned",
+      "score": 80,
+      "match_reason": "Relevant keywords: git, ci/cd, network, devops",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
     {
-      "title": "Software Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-347797",
-      "description": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen. Must-have Anforderungen Mehrjährige Erfahrung im Software-Test",
-      "posted_at": 1797208294,
+      "title": "DevOps Engineer (m/f/d)",
+      "company": "Alphapet Ventures GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-83365",
+      "description": "Join our team Permanent, full-time, remote in Germany (or Munich) Your contribution to more healthy bowls . Behind every full bowl stands technology that works. You keep ERP, B2B shop and GitLab stable and secure. You work independently and closely with developers and our warehouses in Leipzig and Belgium. Your responsibilities You are responsible for the stable operation of our internal application systems (ERP, B2B shop, GitLab and many more) in the cloud , and you are the first point of contact for infrastructure and operations You independently develop our CI/CD pipelines further and build a standard path that enables development teams to",
+      "posted_at": 1797374836,
       "tags": [
-        "Software Engineering",
-        "Remote"
+        "Remote",
+        "System and Network Administration"
       ],
-      "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: testing",
+      "experience": "Early career mentioned",
+      "score": 80,
+      "match_reason": "Relevant keywords: git, ci/cd, network, devops",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "DevOps Engineer (m/w/d)",
+      "company": "Alphapet Ventures GmbH",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-252446",
+      "description": "Werde Teil unseres Teams Festanstellung, unbefristet, Vollzeit, Remote in Deutschland (oder München) Dein Beitrag zu mehr gesunden Näpfen . Hinter jedem gefüllten Napf steckt Technik, die funktioniert. Du hältst ERP, B2B-Shop und GitLab stabil und sicher. Dabei arbeitest du eigenständig und eng mit Entwickler:innen und unseren Lagern in Leipzig und Belgien zusammen. Deine Aufgaben Du verantwortest den stabilen Betrieb unserer internen Anwendungssysteme (ERP, B2B-Shop, GitLab u. v. m.) in der Cloud und bist die erste Ansprechperson für Infrastruktur und Betrieb Du entwickelst unsere CI/CD-Pipelines eigenständig weiter und baust einen Standardw",
+      "posted_at": 1797363037,
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "experience": "Early career mentioned",
+      "score": 80,
+      "match_reason": "Relevant keywords: git, ci/cd, network, devops",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "DevOps Engineer (m/w/d)",
+      "company": "Alphapet Ventures GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-157967",
+      "description": "Werde Teil unseres Teams Festanstellung, unbefristet, Vollzeit, Remote in Deutschland (oder München) Dein Beitrag zu mehr gesunden Näpfen . Hinter jedem gefüllten Napf steckt Technik, die funktioniert. Du hältst ERP, B2B-Shop und GitLab stabil und sicher. Dabei arbeitest du eigenständig und eng mit Entwickler:innen und unseren Lagern in Leipzig und Belgien zusammen. Deine Aufgaben Du verantwortest den stabilen Betrieb unserer internen Anwendungssysteme (ERP, B2B-Shop, GitLab u. v. m.) in der Cloud und bist die erste Ansprechperson für Infrastruktur und Betrieb Du entwickelst unsere CI/CD-Pipelines eigenständig weiter und baust einen Standardw",
+      "posted_at": 1797374838,
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "experience": "Early career mentioned",
+      "score": 80,
+      "match_reason": "Relevant keywords: git, ci/cd, network, devops",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
