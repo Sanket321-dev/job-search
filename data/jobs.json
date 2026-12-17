@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-17T08:01:45.986322+00:00",
+  "updated_at": "2026-12-17T15:28:56.562224+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -25,37 +25,20 @@
       "remote": true
     },
     {
-      "title": "AI Solution Architect (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-188212",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Cluster Environment, Transportation & Energy. DEINE MISSION Als AI Solution Architect (m/w/d) gestaltest Du die KI-/ML-Gesamtarchitektur für komplexe Enterprise-Umgebungen in der Cloud mit Schwerpunkt Microsoft Azure. Du",
-      "posted_at": 1797478292,
+      "title": "(Senior) Consultant (w/m/d) Digital Procurement / eProcurement",
+      "company": "parasus GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/parasus-gmbh/senior-consultant-digital-procurement-eprocurement-berlin-205741",
+      "description": "Was Du bei uns machst Du übernimmst Verantwortung in Kundenprojekten rund um die Digitalisierung von Einkaufsprozessen. Dabei arbeitest Du an Themen wie: Analyse und Optimierung von Source-to-Pay-Prozessen (S2C / P2P) Durchführung von Workshops und Anforderungsanalysen mit Fachbereichen Entwicklung von fachlichen und funktionalen Lösungskonzepten für eProcurement-Plattformen Unterstützung bei der Konfiguration und Implementierung von S2P-Systemen (z. B. Ivalua) Begleitung von Projekten vom Design über Testing bis zum Go-Live Beratung unserer Kunden zu Best Practices im digitalen Einkauf Zusammenarbeit mit technischen Consultants bei Integrati",
+      "posted_at": 1797507062,
       "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
+        "Remote",
+        "Consulting",
+        "Engineering"
       ],
       "experience": "Check listing",
-      "score": 58,
-      "match_reason": "Relevant keywords: azure, git",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Director Consulting Public Sector (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-director-consulting-public-sector-karlsruhe-153602",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Sales. DEINE MISSION Als Director Consulting Public Sector (m/w/d) verantwortest Du komplexe Beratungsmandate im öffentlichen Sektor von der strategischen Konzeption bis zur erfolgreichen Umsetzung. Dabei verbindest",
-      "posted_at": 1797478292,
-      "tags": [
-        "Core Cluster Sales",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: git",
+      "score": 33,
+      "match_reason": "Relevant keywords: git, testing",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
@@ -76,14 +59,13 @@
       "remote": true
     },
     {
-      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-      "company": "virtual7 GmbH",
+      "title": "⚡Senior Account Executive (m|w|d)⚡SaaS + Embedded Software",
+      "company": "ANGEHEUERT GmbH",
       "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-368274",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Healthcare. DEINE MISSION Für den Ausbau unserer Healthcare-Aktivitäten suchen wir eine erfahrene Persönlichkeit mit tiefem Verständnis der gesetzlichen Krankenversicherung (GKV), ausgeprägter Architektur-Expert",
-      "posted_at": 1797478292,
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-account-executive-mwdsaas-embedded-software-karlsruhe-21083",
+      "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior New Business Manager (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss . Schranken, Tickets & Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲 🌴 DEINE BENEFITS: Flexibles Arbeiten: Hybrides Arbeiten vollständig remote ",
+      "posted_at": 1797499919,
       "tags": [
-        "Customer Cluster Healthcare",
         "Remote"
       ],
       "experience": "Check listing",
@@ -93,14 +75,77 @@
       "remote": true
     },
     {
-      "title": "Senior Oracle Data Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
+      "title": "⚡Senior Account Executive (m|w|d)⚡SaaS + Embedded Software",
+      "company": "ANGEHEUERT GmbH",
       "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-299764",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance. DEINE MISSION Als Senior Oracle Data Engineer (m/w/d) übernimmst du fachliche Verantwortung für anspruchsvolle Datenbanklösungen und gestaltest performante, sichere Anwendungen auf Basis von Oracle-Tech",
-      "posted_at": 1797478292,
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-account-executive-mwdsaas-embedded-software-bremen-428087",
+      "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior New Business Manager (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss . Schranken, Tickets & Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲 🌴 DEINE BENEFITS: Flexibles Arbeiten: Hybrides Arbeiten vollständig remote ",
+      "posted_at": 1797499919,
       "tags": [
-        "Customer Cluster Finance",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "⚡Senior Account Executive (m|w|d)⚡SaaS + Embedded Software",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-account-executive-mwdsaas-embedded-software-dortmund-323523",
+      "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior New Business Manager (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss . Schranken, Tickets & Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲 🌴 DEINE BENEFITS: Flexibles Arbeiten: Hybrides Arbeiten vollständig remote ",
+      "posted_at": 1797499919,
+      "tags": [
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "⚡Senior Account Executive (m|w|d)⚡SaaS + Embedded Software",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-account-executive-mwdsaas-embedded-software-bonn-385136",
+      "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior New Business Manager (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss . Schranken, Tickets & Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲 🌴 DEINE BENEFITS: Flexibles Arbeiten: Hybrides Arbeiten vollständig remote ",
+      "posted_at": 1797499919,
+      "tags": [
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "⚡Senior Account Executive (m|w|d)⚡SaaS + Embedded Software ⚡",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-account-executive-mwdsaas-embedded-software-hannover-287593",
+      "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior New Business Manager (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss . Schranken, Tickets & Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲 🌴 DEINE BENEFITS: Flexibles Arbeiten: Hybrides Arbeiten vollständig remote ",
+      "posted_at": 1797499919,
+      "tags": [
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "📈 SaaS Senior Vertriebsmanager B2B (m|w|d) | 50 % Außendienst + Firmenwagen ⚡ Technische Lösungen",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-saas-senior-vertriebsmanager-b2b-mwd-50-aussendienst-firmenwagen-technische-losungen-berlin-403073",
+      "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior Vertriebsmanager B2B (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss . Schranken, Tickets & Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲 🌴 DEINE BENEFITS: Flexibles Arbeiten: Hybrides Arbeiten von deinem Wohnort ",
+      "posted_at": 1797499919,
+      "tags": [
         "Remote"
       ],
       "experience": "Check listing",
