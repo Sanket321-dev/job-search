@@ -1,29 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-16T21:30:05.878075+00:00",
+  "updated_at": "2026-12-17T01:58:03.745685+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
     "Remotive remote API"
   ],
   "jobs": [
-    {
-      "title": "DevOps Engineer (m/f/d)",
-      "company": "Alphapet Ventures GmbH",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-354506",
-      "description": "Join our team Permanent, full-time, remote in Germany (or Munich) Your contribution to more healthy bowls . Behind every full bowl stands technology that works. You keep ERP, B2B shop and GitLab stable and secure. You work independently and closely with developers and our warehouses in Leipzig and Belgium. Your responsibilities You are responsible for the stable operation of our internal application systems (ERP, B2B shop, GitLab and many more) in the cloud , and you are the first point of contact for infrastructure and operations You independently develop our CI/CD pipelines further and build a standard path that enables development teams to",
-      "posted_at": 1797429642,
-      "tags": [
-        "Remote",
-        "System and Network Administration"
-      ],
-      "experience": "Early career mentioned",
-      "score": 80,
-      "match_reason": "Relevant keywords: git, ci/cd, network, devops",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
     {
       "title": "DevOps Engineer (m/w/d)",
       "company": "Alphapet Ventures GmbH",
@@ -56,23 +39,6 @@
       "experience": "Check listing",
       "score": 58,
       "match_reason": "Relevant keywords: git, qa",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Werkstudent:in (m/w/d) Kundenservice, 100 % Homeoffice",
-      "company": "Nutrition-Plus GmbH",
-      "location": "Grafschaft",
-      "url": "https://www.arbeitnow.com/jobs/companies/nutrition-plus-gmbh/werkstudentin-kundenservice-100-homeoffice-grafschaft-379033",
-      "description": "Bei nutri+ glauben wir an eine Welt, in der Tiere respektiert werden und niemand zurückgelassen wird. Deshalb setzen wir uns nicht nur für hochwertige vegane Produkte ein, sondern engagieren uns aktiv für den Tierschutz. Unser Online-Shop wächst stetig und damit auch die Möglichkeiten, noch mehr zu bewegen. Zur Unterstützung unseres Teams suchen wir ab sofort eine zuverlässige und motivierte Werkstudent:in (m/w/d) im Bereich Kundenservice . Deine Mission Du arbeitest gerne strukturiert, behältst auch bei wiederkehrenden Aufgaben den Überblick und hast Freude daran, anderen freundlich und zuverlässig weiterzuhelfen? Dann unterstütze unser Team",
-      "posted_at": 1797431447,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "experience": "Check listing",
-      "score": 48,
-      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
