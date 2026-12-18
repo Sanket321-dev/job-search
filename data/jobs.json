@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-18T04:25:32.754172+00:00",
+  "updated_at": "2026-12-18T10:52:21.005467+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,38 +8,34 @@
   ],
   "jobs": [
     {
-      "title": "DevOps Engineer (m/f/d) – Cloud & Kubernetes",
-      "company": "Pentadoc Gruppe",
-      "location": "Würzburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/pentadoc-gruppe/devops-engineer-cloud-kubernetes-wurzburg-377839",
-      "description": "At 5Plus (part of Pentadoc Group), we build production-grade AI systems that solve real operational problems for our customers, from intelligent document processing and RAG systems to agentic AI applications. As a DevOps Engineer (m/f/d), you make sure these solutions run reliably, securely and at scale. You take technical responsibility for the cloud infrastructure behind our customer projects. That covers early architecture decisions, automated deployments, and day-to-day operation, monitoring and cost optimization across AWS, Azure and GCP. You'll work closely with our AI engineers and with our customers' IT teams to turn unclear requireme",
-      "posted_at": 1797521470,
+      "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
+      "company": "gitlab",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-backend-engineer-source-code-repository-services-ruby-354701",
+      "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and",
+      "posted_at": 1797576931,
       "tags": [
-        "Remote",
-        "System and Network Administration"
+        "DevOps Engineering"
       ],
       "experience": "Check listing",
-      "score": 68,
-      "match_reason": "Relevant keywords: aws, azure, network, devops",
+      "score": 58,
+      "match_reason": "Relevant keywords: git, devops",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
     {
-      "title": "Product Engineer (Web)",
-      "company": "Searoutes",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248",
-      "description": "We are looking for a Product Engineer (Web) to join our Product Engineering team and contribute to the development and continuous improvement of our web platform. This role combines strong frontend engineering skills with a product-oriented mindset. You will be responsible for building and maintaining user-facing web applications using React and TypeScript, while actively contributing to product strategy, UX decisions and technical discussions. Beyond implementation, you will work closely with Product, Design, Backend and DevOps teams to identify user needs, define solutions and deliver features that create measurable business value. You will",
-      "posted_at": 1797531617,
+      "title": "Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Staff)",
+      "company": "gitlab",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-site-reliability-engineer-infrastructure-platforms-uk-intermediate-to-staff-226530",
+      "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and",
+      "posted_at": 1797576931,
       "tags": [
-        "Engineering",
-        "Logistics and Supply Chain",
-        "Tech",
-        "Remote"
+        "Platforms Engineering"
       ],
       "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: devops",
+      "score": 45,
+      "match_reason": "Relevant keywords: git",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
