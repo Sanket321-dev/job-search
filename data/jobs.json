@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-18T00:00:07.107644+00:00",
+  "updated_at": "2026-12-18T04:25:32.754172+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -21,23 +21,6 @@
       "experience": "Check listing",
       "score": 68,
       "match_reason": "Relevant keywords: aws, azure, network, devops",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Sales Engineer (DACH Region)",
-      "company": "Fortanix",
-      "location": "Switzerland",
-      "url": "https://www.arbeitnow.ch/jobs/companies/fortanix/remote-sales-engineer-dach-region-switzerland-482925",
-      "description": "About Us: In today's world, where data spreads across various clouds and devices, traditional security measures aren't enough. Businesses need a dynamic approach to defend against constant cyber threats and ensure agile data security. Fortanix leads the way in data-centric cybersecurity for hybrid multi-cloud environments, bringing visibility, advanced cryptography, and confidential AI solutions. As data breaches become more frequent and traditional defenses fall short, we focus on data exposure management to keep your information safe. Our unified data security platform addresses vulnerabilities in hybrid multi-cloud environments, defends ag",
-      "posted_at": 1797488419,
-      "tags": [
-        "Internet",
-        "Remote"
-      ],
-      "experience": "Early career mentioned",
-      "score": 60,
-      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
