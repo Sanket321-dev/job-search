@@ -1,29 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-18T20:53:18.782341+00:00",
+  "updated_at": "2026-12-18T23:59:10.248658+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
     "Remotive remote API"
   ],
   "jobs": [
-    {
-      "title": "SQL Developer – AI Prompting & Context Engineering",
-      "company": "Bromcom Computers Plc",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
-      "description": "This is a dual role, split between approximately 60% AI-assisted development and agent orchestration, and 40% SQL Server development supporting large-scale data migration. You’ll work within the development team and report to the Software Manager, combining practical AI skills with strong SQL expertise to deliver reliable, efficient solutions. Key Responsibilities AI-Assisted Development & Agent Orchestration (c. 60%) Use AI coding assistants, such as Claude Code or GitHub Copilot, across the development lifecycle, including code generation, refactoring, testing, documentation and review. Build and maintain effective prompts, system instructi",
-      "posted_at": 1797607913,
-      "tags": [
-        "Software & QA",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 73,
-      "match_reason": "Relevant keywords: git, qa, testing, sql, support",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
     {
       "title": "Business Development Manager - Data Centre & Cloud Infrastructure",
       "company": "Huzzle",
@@ -43,19 +26,19 @@
       "remote": true
     },
     {
-      "title": "Automation Engineer (m/w/d)",
-      "company": "group24 AG",
-      "location": "Düsseldorf",
-      "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
-      "description": "DEINE AUFGABEN Du konzipierst, entwickelst und betreibst Workflows , zum Beispiel für Ticket-Routing, User-Onboarding und -Offboarding, Lizenz- und Asset-Verwaltung, Monitoring-Alarme und Kunden-Reportings. Du automatisierst unsere internen Managed-Service-Prozesse und Abläufe in Kundenumgebungen Du bindest unsere Systeme über REST-APIs, Webhooks und Konnektoren an, etwa Microsoft 365, Entra ID, Intune, Azure, unser Ticketsystem, RMM- und Monitoring-Tools sowie Dokumentations- und ERP-Systeme. Du sorgst für Qualität und Nachvollziehbarkeit durch Versionierung, Tests, Fehlerbehandlung, Logging und eine saubere Dokumentation jedes Workflows. Du",
-      "posted_at": 1797609653,
+      "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Justice. DEINE MISSION Als Kubernetes Administrator/Private Cloud Engineer (m/w/d) stellst du sicher, dass unsere Container-Infrastruktur reibungslos läuft und zukunftsfähig bleibt. Deine Mission ist es, eine ho",
+      "posted_at": 1797629494,
       "tags": [
-        "Remote",
-        "Software Development"
+        "Customer Cluster Justice",
+        "Remote"
       ],
-      "experience": "Early career mentioned",
-      "score": 57,
-      "match_reason": "Relevant keywords: azure",
+      "experience": "Check listing",
+      "score": 53,
+      "match_reason": "Relevant keywords: git",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
@@ -93,6 +76,23 @@
       "remote": false
     },
     {
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-410904",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d). Projektstandort: Bonn Zeitraum: 8.Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, e",
+      "posted_at": 1797629494,
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 48,
+      "match_reason": "Relevant keywords: role-family match",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
       "title": "Head of CS - Nachunternehmer (m/w/d)",
       "company": "Cosuno",
       "location": "Berlin/Remote",
@@ -125,23 +125,6 @@
       "remote": false
     },
     {
-      "title": "Incident Responder (CERT) (m/w/d)",
-      "company": "c.cure - Geschäftsbereich der Megamaris GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/ccure-geschaftsbereich-der-megamaris-gmbh/incident-responder-cert-berlin-212818",
-      "description": "Du hast bereits Erfahrung im CERT/ DFIR gesammelt und möchtest deine Skills einsetzen, um Unternehmen dabei zu helfen, wieder betriebsfähig zu werden? Dann ist diese Position eine einmalige Möglichkeit für dich! Für unseren Kunden, ein agiles, dynamisch wachsendes Unternehmen, mit mehreren Standorten in Europa, suchen wir zum nächst möglichen Zeitpunkt einen Incident Response -/ CERT- Analyst (m/w/d). Dich erwartet ein CERT Team aus ca. 20 engagierten Experten. Im europäischen Team betreust du Fälle über den gesamten IR-Lifecycle, von Ransomware über BEC und Fraud bis zu kompromittierten Cloud-Tenants, Webshops oder Supply-Chain-Angriffen; un",
-      "posted_at": 1797607864,
-      "tags": [
-        "Remote",
-        "IT Security"
-      ],
-      "experience": "Check listing",
-      "score": 48,
-      "match_reason": "Relevant keywords: role-family match",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
       "title": "Senior DevOps Engineer (remote, full-time)",
       "company": "Lumiform",
       "location": "Berlin",
@@ -155,6 +138,23 @@
       "experience": "Check listing",
       "score": 38,
       "match_reason": "Relevant keywords: git, network, devops",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Senior Sales Research Specialist (SDR) - DACH",
+      "company": "N2JSoft",
+      "location": "Poste à distance",
+      "url": "https://www.arbeitnow.com/jobs/companies/n2jsoft/remote-senior-sales-research-specialist-sdr-dach-koln-421200",
+      "description": "N2F ist ein schnell wachsendes, französisches B2B-SaaS-Fintech. Über 220 Mitarbeiter treiben die Digitalisierung von Finanzprozessen voran. Mit über 20.000 Kunden und mehr als 1 Million Nutzern in 98 Ländern ist unsere innovative Lösung N2F auf dem europäischen Markt bestens etabliert. N2F ist eine umfassende Lösung für das Management und die Kontrolle von Geschäftsausgaben (Reisekosten- und Spesenabrechnungen sowie Firmenkarten, Eingangsrechnungen und Budgetverwaltung), alles in einer einfachen, intuitiven und vollständig vernetzten Benutzeroberfläche (Web- und Mobile-App). Unser dynamisches und freundliches Team stellt den Menschen in den M",
+      "posted_at": 1797629496,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 33,
+      "match_reason": "Relevant keywords: git, sre",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
