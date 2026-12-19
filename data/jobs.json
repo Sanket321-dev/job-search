@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-18T23:59:10.248658+00:00",
+  "updated_at": "2026-12-19T04:06:23.928845+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -123,23 +123,6 @@
       "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": false
-    },
-    {
-      "title": "Senior DevOps Engineer (remote, full-time)",
-      "company": "Lumiform",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/lumiform/senior-devops-engineer-remote-full-time-berlin-59249",
-      "description": "At Lumiform, we help companies with frontline teams digitise and automate their inspections, so they can meet the highest safety, quality, and efficiency standards every day. Over 1,000 paying customers rely on Lumiform, including EDEKA, AmRest, Virgin Media and Nordsee, with 45,000 active users across manufacturing, retail, logistics, hospitality, healthcare and other compliance-heavy industries. Leading investors like Capnamic and 42CAP invested €10 million in Lumiform, and we turned that into a profitable business that keeps growing fast. Millions of inspections are conducted annually on our platform. Each one makes a workplace safer, a pr",
-      "posted_at": 1797615060,
-      "tags": [
-        "Remote",
-        "System and Network Administration"
-      ],
-      "experience": "Check listing",
-      "score": 38,
-      "match_reason": "Relevant keywords: git, network, devops",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
     },
     {
       "title": "Senior Sales Research Specialist (SDR) - DACH",
