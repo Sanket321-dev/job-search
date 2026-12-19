@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-19T10:24:02.761272+00:00",
+  "updated_at": "2026-12-19T15:38:29.120202+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,19 +8,36 @@
   ],
   "jobs": [
     {
-      "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Justice. DEINE MISSION Als Kubernetes Administrator/Private Cloud Engineer (m/w/d) stellst du sicher, dass unsere Container-Infrastruktur reibungslos läuft und zukunftsfähig bleibt. Deine Mission ist es, eine ho",
-      "posted_at": 1797629494,
+      "title": "BI Architect / Analytics Solution Architect",
+      "company": "Intetics 2",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-bi-architect-analytics-solution-architect-france-324006",
+      "description": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a BI Architect / Analytics Solution Architect to join our team and provide exceptional customer support. Project Description The specialist will design and implement robust BI architectures that connect diverse data sources with actionable analytics. Responsibilities • Design and implement complex BI solutions across cloud and on-premises environments. • Define data models and integration patterns for",
+      "posted_at": 1797679208,
       "tags": [
-        "Customer Cluster Justice",
+        "Information Technology and Services",
         "Remote"
       ],
       "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: git",
+      "score": 58,
+      "match_reason": "Relevant keywords: git, support",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Data Architect (English and French)",
+      "company": "Intetics 2",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-architect-english-and-french-france-496125",
+      "description": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Data Architect to join our team and provide exceptional customer support. Project Description The specialist will shape scalable data platforms that support analytics, integration and responsible use of information. Responsibilities • Design data lakes, data warehouses and streaming architecture. • Develop data models and define cloud architecture and integration patterns. • Design APIs and integrat",
+      "posted_at": 1797679208,
+      "tags": [
+        "Information Technology and Services",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 58,
+      "match_reason": "Relevant keywords: git, support",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
@@ -39,23 +56,6 @@
       "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": false
-    },
-    {
-      "title": "Senior Sales Research Specialist (SDR) - DACH",
-      "company": "N2JSoft",
-      "location": "Poste à distance",
-      "url": "https://www.arbeitnow.com/jobs/companies/n2jsoft/remote-senior-sales-research-specialist-sdr-dach-koln-421200",
-      "description": "N2F ist ein schnell wachsendes, französisches B2B-SaaS-Fintech. Über 220 Mitarbeiter treiben die Digitalisierung von Finanzprozessen voran. Mit über 20.000 Kunden und mehr als 1 Million Nutzern in 98 Ländern ist unsere innovative Lösung N2F auf dem europäischen Markt bestens etabliert. N2F ist eine umfassende Lösung für das Management und die Kontrolle von Geschäftsausgaben (Reisekosten- und Spesenabrechnungen sowie Firmenkarten, Eingangsrechnungen und Budgetverwaltung), alles in einer einfachen, intuitiven und vollständig vernetzten Benutzeroberfläche (Web- und Mobile-App). Unser dynamisches und freundliches Team stellt den Menschen in den M",
-      "posted_at": 1797629496,
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 33,
-      "match_reason": "Relevant keywords: git, sre",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
     },
     {
       "title": "Full-Stack Developer",
