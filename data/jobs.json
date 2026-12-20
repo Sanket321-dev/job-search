@@ -1,12 +1,29 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-20T13:55:44.379119+00:00",
+  "updated_at": "2026-12-20T18:03:25.392363+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
     "Remotive remote API"
   ],
   "jobs": [
+    {
+      "title": "Content Marketing Manager / Content Creator (m/w/d) – LinkedIn & Video – 100 % Remote",
+      "company": "neoBIM GmbH",
+      "location": "Karlsruhe",
+      "url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/content-marketing-manager-content-creator-linkedin-video-100-remote-karlsruhe-486691",
+      "description": "Über neoBIM neoBIM entwickelt KI-Software für die Bau- und Immobilienbranche. Unser Konfigurator macht aus einem Grundstück Gebäudevarianten mit Wirtschaftlichkeitsrechnung. Unser zweites Produkt liest Gemeinderatsprotokolle und findet Bauvorhaben, bevor sie ausgeschrieben werden. Unsere Kunden sind Systembauer, Generalunternehmer und Bauträger. PLIERA (pliera.com) ist unsere Produktmarke. LinkedIn ist unser wichtigster Kanal. Dort sollen Systembauer, Generalunternehmer und Bauträger uns kennenlernen, bevor unser Vertrieb anruft. Dafür suchen wir jemanden, der jede Woche Content macht: Posts, Karussells und kurze Videos, gerne mit dir vor der",
+      "posted_at": 1797771656,
+      "tags": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "experience": "Check listing",
+      "score": 53,
+      "match_reason": "Relevant keywords: sre",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
     {
       "title": "Strategic Account Manager Public Sector (m/w/d)",
       "company": "virtual7 GmbH",
