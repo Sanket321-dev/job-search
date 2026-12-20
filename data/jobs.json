@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-20T18:03:25.392363+00:00",
+  "updated_at": "2026-12-20T22:00:09.591077+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -42,17 +42,18 @@
       "remote": true
     },
     {
-      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-      "company": "ElevenLabs",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
-      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent ",
-      "posted_at": 1797727218,
+      "title": "Werkstudent LinkedIn Copywriting & Outreach (10 bis 20 Std./Woche | 100 % remote | Start ASAP)",
+      "company": "Anna-Maria Witzgall",
+      "location": "Bamberg",
+      "url": "https://www.arbeitnow.com/jobs/companies/anna-maria-witzgall/werkstudent-linkedin-copywriting-outreach-10-bis-20-std-woche-100-remote-start-asap-bamberg-145614",
+      "description": "Über Lean LinkedIn und diese Rolle Wir unterstützen Geschäftsführer aus dem Mittelstand bei der Kundengewinnung auf LinkedIn, von der Strategie bis zur operativen Umsetzung: Content, Community Management und Outreach. Um das Kunden-Fulfillment weiter auszubauen und gemeinsam noch bessere Ergebnisse für unsere Kunden zu liefern, sucht unser kleines Team ab Mitte Januar Verstärkung. Du übernimmst feste Aufgaben bei zwei Kunden und arbeitest direkt in ihren LinkedIn-Accounts mit. Zum Start sind es ca. 10 Stunden pro Woche, ab März ca. 15 Stunden . Die Arbeit ist zu 100 % remote, deine Zeit teilst du dir selbst ein. Deine Aufgaben Erstnachrichten",
+      "posted_at": 1797789647,
       "tags": [
-        "Engineering & Product"
+        "Remote",
+        "Social Media Manager"
       ],
       "experience": "Check listing",
-      "score": 40,
+      "score": 48,
       "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
