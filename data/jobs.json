@@ -1,12 +1,30 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-21T16:26:40.585265+00:00",
+  "updated_at": "2026-12-21T23:21:26.913126+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
     "Remotive remote API"
   ],
   "jobs": [
+    {
+      "title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
+      "company": "IQ Plus AG",
+      "location": "Winterthur",
+      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
+      "description": "Für unseren Kunden suchen wir einen erfahrenen ICT Test Engineer zur Unterstützung eines bestehenden interdisziplinären BizDevOps-Teams im Bereich der Weiterentwicklung einer Applikation zur Auftragsplanung und Ressourcendisposition. Die Produktentwicklung erfolgt nach dem Scaled Agile Framework (SAFe). Zu Ihren Aufgaben gehören die Planung, Vorbereitung und Durchführung manueller Tests sowie die Erstellung, Pflege und Ausführung von Regressionstests. Sie identifizieren, dokumentieren und verfolgen Fehler in Jira bis zu deren Behebung. In enger Zusammenarbeit mit dem BizDevOps-Team klären Sie Anforderungen, Testdaten und Abnahmekriterien. Wei",
+      "posted_at": 1797877857,
+      "tags": [
+        "Remote",
+        "Quality Assurance",
+        "Inspection"
+      ],
+      "experience": "Check listing",
+      "score": 53,
+      "match_reason": "Relevant keywords: devops",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
     {
       "title": "Technical Support Engineer - Cloud Solution - Remote - F/H",
       "company": "Scalingo",
@@ -21,23 +39,6 @@
       "experience": "Check listing",
       "score": 53,
       "match_reason": "Relevant keywords: support",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "HR Generalist",
-      "company": "Nextcloud",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/nextcloud/hr-generalist-berlin-187977",
-      "description": "At Nextcloud we help our users achieve a safe home for all their data. Secure, under your control and developed in an open, transparent and trustworthy way. Our Team of >190 is distributed in 30 countries worldwide. We work remotely and our work culture is shaped by mutual trust, enthusiasm and a strong belief in the principles of open source. At Nextcloud our team is our most important asset. Human Resources plays crucial role in aligning our team to business objectives, promoting company values, and shaping a positive culture. This position requires a practical approach to problem-solving and the ability to build interpersonal relationships",
-      "posted_at": 1797849038,
-      "tags": [
-        "Remote",
-        "Personnel Specialist"
-      ],
-      "experience": "Check listing",
-      "score": 48,
-      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
@@ -59,19 +60,19 @@
       "remote": true
     },
     {
-      "title": "Senior IT Systems Engineer (Linux)",
-      "company": "noris network AG",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-it-systems-engineer-linux-berlin-226179",
-      "description": "Über noris network AG Die noris network AG steht für innovative, sichere und zukunftsfähige IT-Lösungen. Mit über 600 engagierten Mitarbeitenden entwickeln wir leistungsstarke Services in den Bereichen Cloud, Datacenter, Network & Security sowie Managed Applications – betrieben auf einer hochmodernen, mehrfach zertifizierten IT-Infrastruktur mit eigenen Hochsicherheitsrechenzentren. Seit 1993 sind wir kontinuierlich gewachsen und zählen heute zu den führenden IT-Spezialisten in Deutschland. Unser größtes Kapital? Ein starkes, diverses Team mit einem gemeinsamen Ziel: die digitale Zukunft unserer Kunden aktiv mitzugestalten. Deshalb fördern wi",
-      "posted_at": 1797847237,
+      "title": "Senior Applikations-Entwickler / Business Data Analyst & DevOps (22192 / 80–100%)",
+      "company": "IQ Plus AG",
+      "location": "Winterthur",
+      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
+      "description": "Für unseren Kunden suchen wir einen erfahrenen Senior Applikations-Entwickler / Business Data Analyst & DevOps für die zentrale Verkaufsplattform des Schweizer öffentlichen Verkehrs. In dieser Funktion sind Sie für die Datenaufbereitung und Datenpflege sowie das Daten-Releasemanagement inklusive Daten-Hotfixes mitverantwortlich. Im Rahmen des 2nd-Level-Supports analysieren Sie Produktionsstörungen, führen Root-Cause-Analysen durch, klassifizieren Daten- und Softwarefehler und koordinieren deren Behebung mit den zuständigen Fachexperten und Entwicklungsteams. Sie unterstützen das Data-Management-Team durch die Erstellung von Reports und Ad-hoc",
+      "posted_at": 1797877857,
       "tags": [
         "Remote",
-        "System and Network Administration"
+        "Data Scientist"
       ],
       "experience": "Check listing",
-      "score": 43,
-      "match_reason": "Relevant keywords: linux, git, network, sre",
+      "score": 33,
+      "match_reason": "Relevant keywords: support, devops",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
@@ -88,6 +89,73 @@
       "experience": "Check listing",
       "score": 28,
       "match_reason": "Relevant keywords: aws",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-488905",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Healthcare. DEINE MISSION Für den Ausbau unserer Healthcare-Aktivitäten suchen wir eine erfahrene Persönlichkeit mit tiefem Verständnis der gesetzlichen Krankenversicherung (GKV), ausgeprägter Architektur-Expert",
+      "posted_at": 1797877909,
+      "tags": [
+        "Customer Cluster Healthcare",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Senior IT Recruiter (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-it-recruiter-karlsruhe-388829",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Recruiting. DEINE MISSION Als Senior IT Recruiter (m/w/d) bringst du die besten IT-Freelancer und externen Partner in unsere Projekte. Du verhandelst auf Augenhöhe und hältst die Fäden von der ersten Ansprache bis z",
+      "posted_at": 1797877909,
+      "tags": [
+        "Core Cluster Recruiting",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Senior Scrum Master – IAM / BizDevOps (22193 / 60%)",
+      "company": "IQ Plus AG",
+      "location": "Winterthur",
+      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-scrum-master-iam-bizdevops-22193-60-winterthur-49024",
+      "description": "Für unseren Kunden suchen wir einen erfahrenen Senior Scrum Master zur Unterstützung eines 14-köpfigen BizDevOps-Teams, welches das Provisioning und Account Management einer zentralen Identity & Access Management (IAM)-Plattform auf Basis von Omada verantwortet. Das technisch geprägte Umfeld umfasst unter anderem Active Directory, Entra ID, Exchange, SAP und OT. Sie moderieren und entwickeln die agilen Teamgefässe (Planning, Review, Retrospektive und Refinement) kontinuierlich weiter und fördern die Zusammenarbeit, Eigenverantwortung und eine offene Feedbackkultur. Sie unterstützen den Product Owner und die Feature Leads bei der Priorisierung",
+      "posted_at": 1797879643,
+      "tags": [
+        "Remote",
+        "Process Management"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: devops",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Lead Architekt & Platform Engineer (m/w/d)",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-lead-architekt-platform-engineer-frankfurt-am-main-59805",
+      "description": "Lead Architekt & Platform Engineer Du suchst eine Architekturrolle, bei der du nicht in einem jahrzehntelang gewachsenen IT Umfeld nur bestehende Strukturen optimierst? Als Lead Architekt & Platform Engineer erhältst du die Möglichkeit, zentrale Teile einer modernen Cloud und Plattformarchitektur neu aufzubauen und dabei Standards, Integrationsmuster und technische Leitplanken selbst mitzugestalten. Bewirb dich jetzt und baue die technologische Grundlage für die nächste Entwicklungsstufe des Unternehmens mit auf. Deine Benefits als Lead Architekt & Platform Engineer Gestaltungsspielraum: Baue moderne Cloud und Plattformarchitekturen mit auf u",
+      "posted_at": 1797888684,
+      "tags": [
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 23,
+      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     }
