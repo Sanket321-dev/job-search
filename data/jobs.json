@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-21T06:52:40.869107+00:00",
+  "updated_at": "2026-12-21T16:26:40.585265+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -8,36 +8,70 @@
   ],
   "jobs": [
     {
-      "title": "Content Marketing Manager / Content Creator (m/w/d) – LinkedIn & Video – 100 % Remote",
-      "company": "neoBIM GmbH",
-      "location": "Karlsruhe",
-      "url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/content-marketing-manager-content-creator-linkedin-video-100-remote-karlsruhe-486691",
-      "description": "Über neoBIM neoBIM entwickelt KI-Software für die Bau- und Immobilienbranche. Unser Konfigurator macht aus einem Grundstück Gebäudevarianten mit Wirtschaftlichkeitsrechnung. Unser zweites Produkt liest Gemeinderatsprotokolle und findet Bauvorhaben, bevor sie ausgeschrieben werden. Unsere Kunden sind Systembauer, Generalunternehmer und Bauträger. PLIERA (pliera.com) ist unsere Produktmarke. LinkedIn ist unser wichtigster Kanal. Dort sollen Systembauer, Generalunternehmer und Bauträger uns kennenlernen, bevor unser Vertrieb anruft. Dafür suchen wir jemanden, der jede Woche Content macht: Posts, Karussells und kurze Videos, gerne mit dir vor der",
-      "posted_at": 1797771656,
+      "title": "Technical Support Engineer - Cloud Solution - Remote - F/H",
+      "company": "Scalingo",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/scalingo/technical-support-engineer-cloud-solution-remote-f-h-berlin-267736",
+      "description": "🌍 À propos de Scalingo Scalingo est une startup technologique en forte croissance. Notre plateforme cloud européenne, robuste et souveraine, libère les équipes techniques des contraintes d'infrastructure, pour leur permettre de se concentrer sur ce qui compte vraiment : créer, innover et délivrer. Notre PaaS permet de déployer et d'héberger facilement des applications web et des bases de données, sans avoir à gérer l'administration système ou l'infrastructure sous-jacente. Nous accompagnons une grande diversité de clients — startups, scale-ups, grands groupes et institutions publiques — parmi lesquels le Ministère de l'Intérieur ou ENGIE, ave",
+      "posted_at": 1797865264,
       "tags": [
         "Remote",
-        "Social Media Manager"
+        "Customer Service"
       ],
       "experience": "Check listing",
       "score": 53,
-      "match_reason": "Relevant keywords: sre",
+      "match_reason": "Relevant keywords: support",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
     {
-      "title": "Werkstudent LinkedIn Copywriting & Outreach (10 bis 20 Std./Woche | 100 % remote | Start ASAP)",
-      "company": "Anna-Maria Witzgall",
-      "location": "Bamberg",
-      "url": "https://www.arbeitnow.com/jobs/companies/anna-maria-witzgall/werkstudent-linkedin-copywriting-outreach-10-bis-20-std-woche-100-remote-start-asap-bamberg-145614",
-      "description": "Über Lean LinkedIn und diese Rolle Wir unterstützen Geschäftsführer aus dem Mittelstand bei der Kundengewinnung auf LinkedIn, von der Strategie bis zur operativen Umsetzung: Content, Community Management und Outreach. Um das Kunden-Fulfillment weiter auszubauen und gemeinsam noch bessere Ergebnisse für unsere Kunden zu liefern, sucht unser kleines Team ab Mitte Januar Verstärkung. Du übernimmst feste Aufgaben bei zwei Kunden und arbeitest direkt in ihren LinkedIn-Accounts mit. Zum Start sind es ca. 10 Stunden pro Woche, ab März ca. 15 Stunden . Die Arbeit ist zu 100 % remote, deine Zeit teilst du dir selbst ein. Deine Aufgaben Erstnachrichten",
-      "posted_at": 1797789647,
+      "title": "HR Generalist",
+      "company": "Nextcloud",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/nextcloud/hr-generalist-berlin-187977",
+      "description": "At Nextcloud we help our users achieve a safe home for all their data. Secure, under your control and developed in an open, transparent and trustworthy way. Our Team of >190 is distributed in 30 countries worldwide. We work remotely and our work culture is shaped by mutual trust, enthusiasm and a strong belief in the principles of open source. At Nextcloud our team is our most important asset. Human Resources plays crucial role in aligning our team to business objectives, promoting company values, and shaping a positive culture. This position requires a practical approach to problem-solving and the ability to build interpersonal relationships",
+      "posted_at": 1797849038,
       "tags": [
         "Remote",
-        "Social Media Manager"
+        "Personnel Specialist"
       ],
       "experience": "Check listing",
       "score": 48,
       "match_reason": "Relevant keywords: role-family match",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Technical Account Manager - Cloud Solutions - Remote - F/H",
+      "company": "Scalingo",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/scalingo/technical-account-manager-cloud-solutions-remote-f-h-berlin-486146",
+      "description": "🌍 À propos de Scalingo Scalingo est une startup technologique en forte croissance. Notre plateforme cloud européenne, robuste et souveraine, libère les équipes techniques des contraintes d'infrastructure, pour leur permettre de se concentrer sur ce qui compte vraiment : créer, innover et délivrer. Notre PaaS permet de déployer et d'héberger facilement des applications web et des bases de données, sans avoir à gérer l'administration système ou l'infrastructure sous-jacente. Nous accompagnons une grande diversité de clients, startups, scale-ups, grands groupes et institutions publiques, parmi lesquels le Ministère de l'Intérieur ou ENGIE, avec ",
+      "posted_at": 1797865264,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "experience": "Check listing",
+      "score": 48,
+      "match_reason": "Relevant keywords: role-family match",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Senior IT Systems Engineer (Linux)",
+      "company": "noris network AG",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-it-systems-engineer-linux-berlin-226179",
+      "description": "Über noris network AG Die noris network AG steht für innovative, sichere und zukunftsfähige IT-Lösungen. Mit über 600 engagierten Mitarbeitenden entwickeln wir leistungsstarke Services in den Bereichen Cloud, Datacenter, Network & Security sowie Managed Applications – betrieben auf einer hochmodernen, mehrfach zertifizierten IT-Infrastruktur mit eigenen Hochsicherheitsrechenzentren. Seit 1993 sind wir kontinuierlich gewachsen und zählen heute zu den führenden IT-Spezialisten in Deutschland. Unser größtes Kapital? Ein starkes, diverses Team mit einem gemeinsamen Ziel: die digitale Zukunft unserer Kunden aktiv mitzugestalten. Deshalb fördern wi",
+      "posted_at": 1797847237,
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "experience": "Check listing",
+      "score": 43,
+      "match_reason": "Relevant keywords: linux, git, network, sre",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
