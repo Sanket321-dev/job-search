@@ -1,12 +1,29 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-22T04:47:31.674974+00:00",
+  "updated_at": "2026-12-22T12:18:17.313204+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
     "Remotive remote API"
   ],
   "jobs": [
+    {
+      "title": "Customer Success Manager (m/w/d) eNoVA-Editor",
+      "company": "N12h Digital GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/n12h-digital-gmbh/customer-success-manager-enova-editor-berlin-206568",
+      "description": "Über N12h Digital GmbH Wir sind die N12h GmbH aus Stuttgart und machen Verwaltungen, Hochschulen und Unternehmen digitaler. Wir beraten, unterstützen im Betrieb, schulen und bauen Lösungen mit formcycle und n8n - und nun den eNoVA-Editor. Über den Job Das eNoVA-Gesetz (BGBl. I 2026 Nr. 192) macht den Austausch zwischen Notariaten und Verwaltung elektronisch. Ab dem 1. Januar 2027 gilt das auch für Gemeinden und Behörden: Ersuchen etwa zum gemeindlichen Vorkaufsrecht kommen als strukturierte Nachricht über das besondere elektronische Behördenpostfach (beBPo), und die Antwort geht auf demselben Weg zurück. Für Kommunen heißt das: Es braucht ein",
+      "posted_at": 1797930111,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "experience": "Check listing",
+      "score": 58,
+      "match_reason": "Relevant keywords: git, sre",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
     {
       "title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
       "company": "IQ Plus AG",
@@ -22,40 +39,6 @@
       "experience": "Check listing",
       "score": 53,
       "match_reason": "Relevant keywords: devops",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Technical Support Engineer - Cloud Solution - Remote - F/H",
-      "company": "Scalingo",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/scalingo/technical-support-engineer-cloud-solution-remote-f-h-berlin-267736",
-      "description": "🌍 À propos de Scalingo Scalingo est une startup technologique en forte croissance. Notre plateforme cloud européenne, robuste et souveraine, libère les équipes techniques des contraintes d'infrastructure, pour leur permettre de se concentrer sur ce qui compte vraiment : créer, innover et délivrer. Notre PaaS permet de déployer et d'héberger facilement des applications web et des bases de données, sans avoir à gérer l'administration système ou l'infrastructure sous-jacente. Nous accompagnons une grande diversité de clients — startups, scale-ups, grands groupes et institutions publiques — parmi lesquels le Ministère de l'Intérieur ou ENGIE, ave",
-      "posted_at": 1797865264,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: support",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Technical Account Manager - Cloud Solutions - Remote - F/H",
-      "company": "Scalingo",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/scalingo/technical-account-manager-cloud-solutions-remote-f-h-berlin-486146",
-      "description": "🌍 À propos de Scalingo Scalingo est une startup technologique en forte croissance. Notre plateforme cloud européenne, robuste et souveraine, libère les équipes techniques des contraintes d'infrastructure, pour leur permettre de se concentrer sur ce qui compte vraiment : créer, innover et délivrer. Notre PaaS permet de déployer et d'héberger facilement des applications web et des bases de données, sans avoir à gérer l'administration système ou l'infrastructure sous-jacente. Nous accompagnons une grande diversité de clients, startups, scale-ups, grands groupes et institutions publiques, parmi lesquels le Ministère de l'Intérieur ou ENGIE, avec ",
-      "posted_at": 1797865264,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "experience": "Check listing",
-      "score": 48,
-      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
@@ -93,40 +76,6 @@
       "remote": true
     },
     {
-      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-488905",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Healthcare. DEINE MISSION Für den Ausbau unserer Healthcare-Aktivitäten suchen wir eine erfahrene Persönlichkeit mit tiefem Verständnis der gesetzlichen Krankenversicherung (GKV), ausgeprägter Architektur-Expert",
-      "posted_at": 1797877909,
-      "tags": [
-        "Customer Cluster Healthcare",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 28,
-      "match_reason": "Relevant keywords: git",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Senior IT Recruiter (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-it-recruiter-karlsruhe-388829",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Recruiting. DEINE MISSION Als Senior IT Recruiter (m/w/d) bringst du die besten IT-Freelancer und externen Partner in unsere Projekte. Du verhandelst auf Augenhöhe und hältst die Fäden von der ersten Ansprache bis z",
-      "posted_at": 1797877909,
-      "tags": [
-        "Core Cluster Recruiting",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 28,
-      "match_reason": "Relevant keywords: git",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
       "title": "Senior Scrum Master – IAM / BizDevOps (22193 / 60%)",
       "company": "IQ Plus AG",
       "location": "Winterthur",
@@ -140,22 +89,6 @@
       "experience": "Check listing",
       "score": 28,
       "match_reason": "Relevant keywords: devops",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Lead Architekt & Platform Engineer (m/w/d)",
-      "company": "ANGEHEUERT GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-lead-architekt-platform-engineer-frankfurt-am-main-59805",
-      "description": "Lead Architekt & Platform Engineer Du suchst eine Architekturrolle, bei der du nicht in einem jahrzehntelang gewachsenen IT Umfeld nur bestehende Strukturen optimierst? Als Lead Architekt & Platform Engineer erhältst du die Möglichkeit, zentrale Teile einer modernen Cloud und Plattformarchitektur neu aufzubauen und dabei Standards, Integrationsmuster und technische Leitplanken selbst mitzugestalten. Bewirb dich jetzt und baue die technologische Grundlage für die nächste Entwicklungsstufe des Unternehmens mit auf. Deine Benefits als Lead Architekt & Platform Engineer Gestaltungsspielraum: Baue moderne Cloud und Plattformarchitekturen mit auf u",
-      "posted_at": 1797888684,
-      "tags": [
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 23,
-      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     }
