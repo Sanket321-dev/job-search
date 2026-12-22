@@ -1,29 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-22T12:18:17.313204+00:00",
+  "updated_at": "2026-12-22T19:44:41.228340+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
     "Remotive remote API"
   ],
   "jobs": [
-    {
-      "title": "Customer Success Manager (m/w/d) eNoVA-Editor",
-      "company": "N12h Digital GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/n12h-digital-gmbh/customer-success-manager-enova-editor-berlin-206568",
-      "description": "Über N12h Digital GmbH Wir sind die N12h GmbH aus Stuttgart und machen Verwaltungen, Hochschulen und Unternehmen digitaler. Wir beraten, unterstützen im Betrieb, schulen und bauen Lösungen mit formcycle und n8n - und nun den eNoVA-Editor. Über den Job Das eNoVA-Gesetz (BGBl. I 2026 Nr. 192) macht den Austausch zwischen Notariaten und Verwaltung elektronisch. Ab dem 1. Januar 2027 gilt das auch für Gemeinden und Behörden: Ersuchen etwa zum gemeindlichen Vorkaufsrecht kommen als strukturierte Nachricht über das besondere elektronische Behördenpostfach (beBPo), und die Antwort geht auf demselben Weg zurück. Für Kommunen heißt das: Es braucht ein",
-      "posted_at": 1797930111,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "experience": "Check listing",
-      "score": 58,
-      "match_reason": "Relevant keywords: git, sre",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
     {
       "title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
       "company": "IQ Plus AG",
@@ -56,6 +39,40 @@
       "experience": "Check listing",
       "score": 33,
       "match_reason": "Relevant keywords: support, devops",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "sustaind GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-487024",
+      "description": "Mit Sustaind bauen wir KI-Agenten, die jede für unsere B2B-Kunden relevante Rechtsänderung verfolgen : täglich, weltweit und ohne manuelle Recherche. Unsere Kunden nutzen diese Daten, um Compliance-Risiken zu minimieren und Rechtspflichten weltweit zu managen. Als einer der ersten Anbieter im Legal-Monitoring bieten wir dazu, gemeinsam mit der Great Lakes Insurance SE (Munich-Re-Gruppe), eine Leistungsgarantie für Richtigkeit, Vollständigkeit und Aktualität an. Das bedeutet eine echte Haftungsumkehr: Unsere Kunden tragen das Risiko von KI-Fehlern nicht mehr allein. Bei uns baust Du eine Plattform, auf der das sicher, nachvollziehbar, zertifiz",
+      "posted_at": 1797949835,
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "experience": "Check listing",
+      "score": 33,
+      "match_reason": "Relevant keywords: network, devops",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
+      "company": "Itility B.V.",
+      "location": "Werken op afstand",
+      "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
+      "description": "Bij Itility werken we aan complexe digitale transformaties binnen onder andere semicon, energy, manufacturing, defensie en retail. In deze omgevingen zijn applicaties, integraties, data en platformen nauw met elkaar verbonden en heeft softwarekwaliteit directe impact op de business. Daarom zoeken we een ervaren Senior Test Automation Engineer die verder kijkt dan het automatiseren van testscenario’s. Je combineert diepgaande technische kennis met een brede blik op softwarekwaliteit: je ontwerpt en ontwikkelt geautomatiseerde testoplossingen, denkt mee over de teststrategie en helpt teams structureel slimmer en effectiever te testen. In deze c",
+      "posted_at": 1797943901,
+      "tags": [
+        "Software",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 33,
+      "match_reason": "Relevant keywords: git, testing",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
