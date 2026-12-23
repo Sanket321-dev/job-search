@@ -1,12 +1,28 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-23T00:03:05.297621+00:00",
+  "updated_at": "2026-12-23T06:44:47.926586+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
     "Remotive remote API"
   ],
   "jobs": [
+    {
+      "title": "Technical Support Engineer (APAC)",
+      "company": "Lovable",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152",
+      "description": "TL;DR This role is for an experienced support professional who wants to work closer to product, customers and AI. Our AI agent already handles the first line. Your job is to make known issues smaller, ideally until they disappear, through better documentation, smarter workflows, product fixes and training our AI. When the hardest problems reach a human, you own them from start to finish and feed what you learn straight into the product. This is a full-time, remote contractor position. You'll need to be available during APAC business hours so our global users get support around the clock. Why Lovable? Lovable is the software creation platform ",
+      "posted_at": 1797986413,
+      "tags": [
+        "Customer Experience"
+      ],
+      "experience": "Check listing",
+      "score": 53,
+      "match_reason": "Relevant keywords: support",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
     {
       "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
       "company": "virtual7 GmbH",
@@ -71,23 +87,6 @@
       "experience": "Check listing",
       "score": 28,
       "match_reason": "Relevant keywords: network",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Senior Scrum Master – IAM / BizDevOps (22193 / 60%)",
-      "company": "IQ Plus AG",
-      "location": "Winterthur",
-      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-scrum-master-iam-bizdevops-22193-60-winterthur-49024",
-      "description": "Für unseren Kunden suchen wir einen erfahrenen Senior Scrum Master zur Unterstützung eines 14-köpfigen BizDevOps-Teams, welches das Provisioning und Account Management einer zentralen Identity & Access Management (IAM)-Plattform auf Basis von Omada verantwortet. Das technisch geprägte Umfeld umfasst unter anderem Active Directory, Entra ID, Exchange, SAP und OT. Sie moderieren und entwickeln die agilen Teamgefässe (Planning, Review, Retrospektive und Refinement) kontinuierlich weiter und fördern die Zusammenarbeit, Eigenverantwortung und eine offene Feedbackkultur. Sie unterstützen den Product Owner und die Feature Leads bei der Priorisierung",
-      "posted_at": 1797879643,
-      "tags": [
-        "Remote",
-        "Process Management"
-      ],
-      "experience": "Check listing",
-      "score": 28,
-      "match_reason": "Relevant keywords: devops",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
