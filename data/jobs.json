@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-24T07:07:55.290432+00:00",
+  "updated_at": "2026-12-24T15:13:37.606906+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -23,60 +23,6 @@
       "experience": "Check listing",
       "score": 58,
       "match_reason": "Relevant keywords: aws, support",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Test Automation Engineer with DevOps Skills (m/f/d)",
-      "company": "Fioneer",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
-      "description": "Innovation is and will always be the core of SAP Fioneer, and it is the promise of why we were spun out of SAP: agility, innovation, and delivery. SAP Fioneer builds on a heritage of outstanding technology and a deep understanding of corporate and consumer demands. At the heart of it all it is simple: We bring financial services to the next level with innovative software solutions and platforms. We are helping companies in the financial services industry to achieve speed, scalability, and cost-efficiency through digital business innovation, cloud technology, and solutions that cover banking and insurance processes end-to-end. A global company",
-      "posted_at": 1798082414,
-      "tags": [
-        "Information Technology and Services",
-        "Banking",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 58,
-      "match_reason": "Relevant keywords: git, devops",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
-      "company": "Cloudfactory",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/remote-ai-translation-quality-reviewer-french-italian-independent-contractor-germany-351736",
-      "description": "Who we are At CloudFactory, we are a mission-driven team passionate about unlocking the disruptive potential of AI for the world. By combining advanced technology with a global network of talented experts, we make unusable data usable and inference reliable and trustworthy, driving real-world business value at scale. More than just a workplace, we're a global community founded on strong relationships and the belief that meaningful work transforms lives. Our commitment to earning, learning, and serving fuels everything we do, as we strive to connect one million people to meaningful work and build leaders worth following. Our culture At CloudFa",
-      "posted_at": 1798050007,
-      "tags": [
-        "Information Technology and Services",
-        "Operations",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: network",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Data Engineer – Azure Databricks / Data Lakehouse",
-      "company": "Coopers Group AG",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388",
-      "description": "................ Für unseren Kunden in Österreich (Remote) , suchen wir eine:n erfahrene:n Data Engineer – Azure Databricks / Data Lakehouse. Deine Aufgaben: Weiterentwicklung und Optimierung einer modernen Data-Lakehouse-Plattform auf Basis von Azure Databricks Umsetzung von Data-Engineering- und AI-Engineering-Lösungen Entwicklung und Optimierung von Spark-Anwendungen für Batch- und Streaming-Verarbeitung Implementierung und Optimierung von Datenpartitionierung sowie Performance- und Verarbeitungsprozessen Arbeit mit Azure-Databricks-Funktionen wie Unity Catalog, Jobs und Databricks Asset Bundles (DABs) Sicherstellung von Clean Code, Engine",
-      "posted_at": 1798023641,
-      "tags": [
-        "Remote",
-        "Data Processing",
-        "Data Engineer"
-      ],
-      "experience": "Check listing",
-      "score": 45,
-      "match_reason": "Relevant keywords: azure",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
