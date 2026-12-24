@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-24T00:59:52.364063+00:00",
+  "updated_at": "2026-12-24T07:07:55.290432+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -27,6 +27,24 @@
       "remote": true
     },
     {
+      "title": "Test Automation Engineer with DevOps Skills (m/f/d)",
+      "company": "Fioneer",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
+      "description": "Innovation is and will always be the core of SAP Fioneer, and it is the promise of why we were spun out of SAP: agility, innovation, and delivery. SAP Fioneer builds on a heritage of outstanding technology and a deep understanding of corporate and consumer demands. At the heart of it all it is simple: We bring financial services to the next level with innovative software solutions and platforms. We are helping companies in the financial services industry to achieve speed, scalability, and cost-efficiency through digital business innovation, cloud technology, and solutions that cover banking and insurance processes end-to-end. A global company",
+      "posted_at": 1798082414,
+      "tags": [
+        "Information Technology and Services",
+        "Banking",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 58,
+      "match_reason": "Relevant keywords: git, devops",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
       "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
       "company": "Cloudfactory",
       "location": "Germany",
@@ -41,23 +59,6 @@
       "experience": "Check listing",
       "score": 53,
       "match_reason": "Relevant keywords: network",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Customer Service Specialist (m/w/d) für Premium Hundezubehör",
-      "company": "William Walker GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/william-walker-gmbh/customer-service-specialist-fur-premium-hundezubehor-berlin-297216",
-      "description": "Moin, wir sind William Walker. Hast du Lust, die Stimme einer der spannendsten Premium-Marken für Hundezubehör zu sein – und unseren Kund:innen jeden Tag weiterzuhelfen? „Creating products dogs need and humans love“ – das ist unser Anspruch an alles, was wir machen. Unsere Halsbänder, Leinen, Geschirre und Betten verbinden Stil, Funktion und Qualität, und über 70.000 Hund-Mensch-Teams in rund 50 Ländern teilen mit uns schon heute ihre William Walker Moments – über unseren Onlineshop und ausgewählte Händler. Premium hört für uns nicht beim Produkt auf. Ob eine Frage zur richtigen Größe, ein Umtausch oder ein Paket, das noch unterwegs ist: Unse",
-      "posted_at": 1798036254,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "experience": "Check listing",
-      "score": 48,
-      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
