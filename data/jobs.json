@@ -1,12 +1,31 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-23T20:18:28.697497+00:00",
+  "updated_at": "2026-12-24T00:59:52.364063+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
     "Remotive remote API"
   ],
   "jobs": [
+    {
+      "title": "Data Privacy Compliance Specialist",
+      "company": "DeepHealth",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.nl/jobs/companies/deephealth/remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144",
+      "description": "The Data Privacy Compliance Specialist supports DeepHealth's global data privacy programs, including HIPAA and GDPR. Reporting to the Data Privacy Compliance Lead, this role collaborates across the organization to help ensure personal data is collected, processed, and stored in line with applicable privacy laws and DeepHealth requirements. Essential Duties and Responsibilities Support organizational data privacy efforts and help ensure compliance with applicable local, national, and global privacy laws and regulations. Assist with the Privacy by Design program supporting product development and modification, including software and AI use case",
+      "posted_at": 1798061513,
+      "tags": [
+        "Quality",
+        "Regulatory",
+        "and Compliance",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 58,
+      "match_reason": "Relevant keywords: aws, support",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
     {
       "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
       "company": "Cloudfactory",
@@ -22,23 +41,6 @@
       "experience": "Check listing",
       "score": 53,
       "match_reason": "Relevant keywords: network",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d). Projektstandort: Bonn Zeitraum: 8.Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, e",
-      "posted_at": 1798029113,
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 48,
-      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
