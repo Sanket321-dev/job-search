@@ -1,48 +1,12 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-25T07:27:46.907922+00:00",
+  "updated_at": "2026-12-25T15:20:02.172858+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
     "Remotive remote API"
   ],
   "jobs": [
-    {
-      "title": "Platform / DevOps / SRE Engineer",
-      "company": "European Dynamics",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-platform-devops-sre-engineer-paris-322007",
-      "description": "We currently have a vacancy for a Platform / DevOps / SRE Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that will closely cooperate with a major client’s IT team. Your tasks Provide ongoing engineering and operational support for Microsoft Azure and Databricks environments; Administer and maintain Databricks workspaces, compute resources, and platform configurations; Maintain and support CI/CD pipelines and Git-based development and deployment processes; Support infrastructure a",
-      "posted_at": 1798132804,
-      "tags": [
-        "Computer Software",
-        "PRD",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 78,
-      "match_reason": "Relevant keywords: azure, git, ci/cd, support, devops",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
-      "company": "Cloudfactory",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/cloudfactory/remote-ai-translation-quality-reviewer-french-italian-independent-contractor-france-356286",
-      "description": "Who we are At CloudFactory, we are a mission-driven team passionate about unlocking the disruptive potential of AI for the world. By combining advanced technology with a global network of talented experts, we make unusable data usable and inference reliable and trustworthy, driving real-world business value at scale. More than just a workplace, we're a global community founded on strong relationships and the belief that meaningful work transforms lives. Our commitment to earning, learning, and serving fuels everything we do, as we strive to connect one million people to meaningful work and build leaders worth following. Our culture At CloudFa",
-      "posted_at": 1798143619,
-      "tags": [
-        "Information Technology and Services",
-        "Operations",
-        "Remote"
-      ],
-      "experience": "Check listing",
-      "score": 53,
-      "match_reason": "Relevant keywords: network",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
     {
       "title": "Strategic Account Manager Public Sector (m/w/d)",
       "company": "virtual7 GmbH",
