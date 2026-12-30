@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-30T13:21:58.379794+00:00",
+  "updated_at": "2026-12-30T20:29:15.565248+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -43,23 +43,6 @@
       "remote": true
     },
     {
-      "title": "QoS Specialist (Remote)",
-      "company": "AZURREO",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/azurreo/qos-specialist-remote-paris-115113",
-      "description": "Location: Fully remote, based in Lebanon, Syria or Turkey only. ABOUT AZURREO Azurreo is a telecom company based in Croissy-sur-Seine, near Paris, with more than 15 years of experience in the sector. Its methods have been applied to over 250 projects in 25 countries. It works on quality of service (QoS) testing and fraud detection on mobile networks, including the installation and maintenance of the equipment used. Azurreo is fully remote, with around 50 people across seven countries. THE ROLE Quality of Service keeps our sites stable and our customers informed. As QoS Specialist, you will monitor daily site performance, follow incidents thro",
-      "posted_at": 1798542038,
-      "tags": [
-        "Remote",
-        "System and Network Administration"
-      ],
-      "experience": "Check listing",
-      "score": 58,
-      "match_reason": "Relevant keywords: testing, network",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
       "title": "Director Consulting Public Sector (m/w/d)",
       "company": "virtual7 GmbH",
       "location": "Homeoffice",
@@ -77,53 +60,21 @@
       "remote": true
     },
     {
-      "title": "Operational Service Excellence Manager",
-      "company": "Radiant",
-      "location": "United Kingdom - Remote *",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/remote-operational-service-excellence-manager-476133",
-      "description": "About Radiant Radiant is building AI native cloud infrastructure for the most demanding compute workloads. Our platform combines high density GPU compute, high performance networking, storage, data centre operations and cloud software. We design and operate infrastructure for customers who require predictable performance, strong security, operational resilience and clear service accountability. As Radiant expands across multiple sites, regions and customer environments, we are building the operating model, processes and tooling needed to deliver consistently at scale. About the role The Operational Service Excellence Manager will define and i",
-      "posted_at": 1798612814,
+      "title": "Technical Support Engineer, L2",
+      "company": "Lemonway",
+      "location": "Poste à distance",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-110201",
+      "description": "Lemonway est un établissement de paiement européen qui accompagne des marketplaces, plateformes de financement participatif et e-commerçants dans la gestion de leurs paiements, wallets et parcours KYC. Au sein de l’équipe Customer Services, le support L2 prend en charge les demandes techniques complexes qui nécessitent une investigation approfondie. L’équipe travaille en lien étroit avec le Customer Care, le Produit, le Développement, l’Infrastructure, le KYC et les équipes d’intégration. Le périmètre couvre notamment les APIs, l’Online Onboarding, le KYC, les comptes et wallets, les dashboards partenaires, les back-offices et les outils opér",
+      "posted_at": 1798645884,
       "tags": [
-        "Customer Office"
+        "Operations",
+        "Remote"
       ],
       "experience": "Check listing",
       "score": 53,
-      "match_reason": "Relevant keywords: network",
+      "match_reason": "Relevant keywords: support",
       "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": false
-    },
-    {
-      "title": "Data Center Solutions Architect",
-      "company": "Radiant",
-      "location": "United Kingdom - Remote *",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/remote-data-center-solutions-architect-495179",
-      "description": "Role Profile Job Title: Data Centre Solutions Architect Reports to: Head of Data Centre Development Location: UK hybrid Company Overview: Radiant is redefining how AI infrastructure is built. We design and operate AI-native cloud platforms engineered for sovereignty, performance, and scale. Our infrastructure powers GPU-native workloads, multi-tenant control planes, and high-performance AI systems designed for the most demanding environments. We are not building a generic cloud. We are building purpose-built AI infrastructure — from powered land, to compute, to software. As we scale, we’re building this organisation from the ground up. We’re ",
-      "posted_at": 1798612814,
-      "tags": [
-        "Development"
-      ],
-      "experience": "Check listing",
-      "score": 48,
-      "match_reason": "Relevant keywords: role-family match",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": false
-    },
-    {
-      "title": "Senior Account Executive",
-      "company": "Bluecatnetworks",
-      "location": "UK - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/bluecatnetworks/remote-senior-account-executive-343576",
-      "description": "BlueCat and LiveAction offer complementary solutions to enhance network performance and security. LiveAction’s Network Intelligence platform transforms complex data into actionable insights, providing organizations with a comprehensive view of their network, from network and application performance to security. This enables enterprise teams to rapidly resolve network issues at scale, accelerate threat response, increase employee productivity, and reduce business risk. Meanwhile, BlueCat provides a suite of solutions that help network, security, applications, and cloud and DevOps teams optimize the IP environment, driving business outcomes for",
-      "posted_at": 1798600079,
-      "tags": [
-        "AE",
-        "Hybrid"
-      ],
-      "experience": "Check listing",
-      "score": 33,
-      "match_reason": "Relevant keywords: network, devops",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": false
+      "remote": true
     },
     {
       "title": "Full-Stack Developer",
@@ -189,6 +140,39 @@
       "experience": "Check listing",
       "score": 28,
       "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Senior Systemadministrator (m/w/d) – Microsoft Cloud & Citrix",
+      "company": "netzbest GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/netzbest-gmbh/remote-senior-systemadministrator-microsoft-cloud-citrix-deutschlandweit-222978",
+      "description": "Wir sind ein inhabergeführtes IT-Dienstleistungsunternehmen aus Berlin und seit über 15 Jahren am Markt. Unser Team betreut die IT-Infrastruktur von mehr als 15.000 Mitarbeitenden in der Pflegebranche an über 2.500 Arbeitsplätzen. Unser Ziel: Die Menschen im Arbeitsalltag sollen sich auf moderne Technologie verlassen können – vom Support bis zum stabilen Systembetrieb. Unser Schwerpunkt liegt auf kleinen und mittelständischen Unternehmen, vor allem in der Pflege. Mit viel Erfahrung und einem klaren Blick für die Bedürfnisse unserer Kunden entwickeln wir IT-Lösungen, die den Alltag sicher und unkompliziert machen – von der Unternehmenscloud bi",
+      "posted_at": 1798645883,
+      "tags": [
+        "IT-Services",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: support",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Principal GSI Partner Manager - Accenture (EMEA)",
+      "company": "Datadog",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/remote-principal-gsi-partner-manager-accenture-emea-40001",
+      "description": "<p>We are looking for an experienced Partner Sales Manager to ignite partnerships by identifying and recruiting new partners for long-term success and nurture ongoing relationships with key strategic Global Systems Integrator partners. Our ultimate goal is building channels and alliances that drive new customer adoption and revenue. This is a great opportunity for you to join a high-growth cloud software company and help blaze the path for our company's expansion.</p> <p><em>At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workpla",
+      "posted_at": 1798646122,
+      "tags": [
+        "Channels & Alliances"
+      ],
+      "experience": "Check listing",
+      "score": 23,
+      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     }
