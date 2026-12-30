@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-29T23:59:42.470938+00:00",
+  "updated_at": "2026-12-30T05:24:36.164660+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -40,6 +40,23 @@
       "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
+    },
+    {
+      "title": "Senior Account Executive",
+      "company": "Bluecatnetworks",
+      "location": "UK - Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/bluecatnetworks/remote-senior-account-executive-343576",
+      "description": "BlueCat and LiveAction offer complementary solutions to enhance network performance and security. LiveAction’s Network Intelligence platform transforms complex data into actionable insights, providing organizations with a comprehensive view of their network, from network and application performance to security. This enables enterprise teams to rapidly resolve network issues at scale, accelerate threat response, increase employee productivity, and reduce business risk. Meanwhile, BlueCat provides a suite of solutions that help network, security, applications, and cloud and DevOps teams optimize the IP environment, driving business outcomes for",
+      "posted_at": 1798600079,
+      "tags": [
+        "AE",
+        "Hybrid"
+      ],
+      "experience": "Check listing",
+      "score": 33,
+      "match_reason": "Relevant keywords: network, devops",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": false
     },
     {
       "title": "Full-Stack Developer",
