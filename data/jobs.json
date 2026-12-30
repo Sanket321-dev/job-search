@@ -1,12 +1,47 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-30T05:24:36.164660+00:00",
+  "updated_at": "2026-12-30T13:21:58.379794+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
     "Remotive remote API"
   ],
   "jobs": [
+    {
+      "title": "AI Solution Architect (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-283613",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Cluster Environment, Transportation & Energy. DEINE MISSION Als AI Solution Architect (m/w/d) gestaltest Du die KI-/ML-Gesamtarchitektur für komplexe Enterprise-Umgebungen in der Cloud mit Schwerpunkt Microsoft Azure. Du",
+      "posted_at": 1798624318,
+      "tags": [
+        "Customer Cluster Environment",
+        "Transportation & Energy",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 58,
+      "match_reason": "Relevant keywords: azure, git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "App Testers wanted in Switzerland!",
+      "company": "Tester Work",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.ch/jobs/companies/tester-work/remote-app-testers-wanted-in-switzerland-switzerland-anywhere-59906",
+      "description": "Tester Work provides access to exciting and rewarding project-based opportunities for freelancers. Learn new skills and earn money by testing world-class apps and websites. 🌎 For this specific project, we are looking for QA testers and tech enthusiasts in Switzerland! Having joined our community, you will then have regular access to a range of other projects, with unique requirements and workflows: Test Case Executions : Perform a set of flows using specific instructions and compare the results observed with the expected/intended results provided. Functional Exploratory Test Cases : Explore the application or website’s functionality based on ",
+      "posted_at": 1798624313,
+      "tags": [
+        "QA Testing",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 58,
+      "match_reason": "Relevant keywords: qa, testing",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
     {
       "title": "QoS Specialist (Remote)",
       "company": "AZURREO",
@@ -25,21 +60,53 @@
       "remote": true
     },
     {
-      "title": "Performance Marketing Manager (m/w/d)",
-      "company": "BodyFokus GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/bodyfokus-gmbh/performance-marketing-manager-berlin-229288",
-      "description": "Du holst aus Google Search auch dann noch profitabel Neukunden, wenn andere den Kanal für ausgereizt halten, und skalierst Demand-Gen-Kampagnen, ohne dass dir der CAC davonläuft? Du behandelst Microsoft Ads als eigenen Kanal und nicht als Kopie deines Google-Kontos? Dann gestalte unser Performance Marketing Team mit: von Strategie und Budget über Kampagnen und Funnels bis zum Test neuer Netzwerke. Wir bei BodyFokus sind der Longevity-Lebensbegleiter für Mensch und Hund. Über unsere Marken BodyFokus, BeautyFokus und PetFokus helfen wir mehr als 250.000 Menschen und ihren Hunden im DACH-Raum, ihre Gesundheit aktiv in die Hand zu nehmen. Wir sin",
-      "posted_at": 1798560052,
+      "title": "Director Consulting Public Sector (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-director-consulting-public-sector-karlsruhe-465210",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Sales. DEINE MISSION Als Director Consulting Public Sector (m/w/d) verantwortest Du komplexe Beratungsmandate im öffentlichen Sektor von der strategischen Konzeption bis zur erfolgreichen Umsetzung. Dabei verbindest",
+      "posted_at": 1798624318,
       "tags": [
-        "Remote",
-        "Online Marketing"
+        "Core Cluster Sales",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 53,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Operational Service Excellence Manager",
+      "company": "Radiant",
+      "location": "United Kingdom - Remote *",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/remote-operational-service-excellence-manager-476133",
+      "description": "About Radiant Radiant is building AI native cloud infrastructure for the most demanding compute workloads. Our platform combines high density GPU compute, high performance networking, storage, data centre operations and cloud software. We design and operate infrastructure for customers who require predictable performance, strong security, operational resilience and clear service accountability. As Radiant expands across multiple sites, regions and customer environments, we are building the operating model, processes and tooling needed to deliver consistently at scale. About the role The Operational Service Excellence Manager will define and i",
+      "posted_at": 1798612814,
+      "tags": [
+        "Customer Office"
+      ],
+      "experience": "Check listing",
+      "score": 53,
+      "match_reason": "Relevant keywords: network",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": false
+    },
+    {
+      "title": "Data Center Solutions Architect",
+      "company": "Radiant",
+      "location": "United Kingdom - Remote *",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/remote-data-center-solutions-architect-495179",
+      "description": "Role Profile Job Title: Data Centre Solutions Architect Reports to: Head of Data Centre Development Location: UK hybrid Company Overview: Radiant is redefining how AI infrastructure is built. We design and operate AI-native cloud platforms engineered for sovereignty, performance, and scale. Our infrastructure powers GPU-native workloads, multi-tenant control planes, and high-performance AI systems designed for the most demanding environments. We are not building a generic cloud. We are building purpose-built AI infrastructure — from powered land, to compute, to software. As we scale, we’re building this organisation from the ground up. We’re ",
+      "posted_at": 1798612814,
+      "tags": [
+        "Development"
       ],
       "experience": "Check listing",
       "score": 48,
       "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
+      "remote": false
     },
     {
       "title": "Senior Account Executive",
@@ -75,20 +142,55 @@
       "remote": true
     },
     {
-      "title": "Security Solutions Engineer",
-      "company": "Mazehq",
-      "location": "Remote (UK)",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/mazehq/remote-security-solutions-engineer-180435",
-      "description": "Summary of the Role Maze is building AI-native vulnerability management. Our agents investigate each finding the way a senior security engineer would, and give security teams a short, validated list of what's actually exploitable. We sell two products: Maze Cloud , for vulnerabilities across cloud infrastructure, and Maze Code , our AI-SCA and AI-SAST product for application code and its dependencies. We're hiring a Security Solutions Engineer to own the technical side of our UK and European deals. You'll be the technical lead alongside our Account Executives from first call to signature, run the proofs of value (POVs) that win deals, and bri",
-      "posted_at": 1798558818,
+      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-353765",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Healthcare. DEINE MISSION Für den Ausbau unserer Healthcare-Aktivitäten suchen wir eine erfahrene Persönlichkeit mit tiefem Verständnis der gesetzlichen Krankenversicherung (GKV), ausgeprägter Architektur-Expert",
+      "posted_at": 1798624318,
       "tags": [
-        "GTM"
+        "Customer Cluster Healthcare",
+        "Remote"
       ],
       "experience": "Check listing",
-      "score": 23,
-      "match_reason": "Relevant keywords: role-family match",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
       "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": false
+      "remote": true
+    },
+    {
+      "title": "Senior IT Recruiter (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-it-recruiter-karlsruhe-453866",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Recruiting. DEINE MISSION Als Senior IT Recruiter (m/w/d) bringst du die besten IT-Freelancer und externen Partner in unsere Projekte. Du verhandelst auf Augenhöhe und hältst die Fäden von der ersten Ansprache bis z",
+      "posted_at": 1798624318,
+      "tags": [
+        "Core Cluster Recruiting",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Senior Oracle Data Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-192686",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance. DEINE MISSION Als Senior Oracle Data Engineer (m/w/d) übernimmst du fachliche Verantwortung für anspruchsvolle Datenbanklösungen und gestaltest performante, sichere Anwendungen auf Basis von Oracle-Tech",
+      "posted_at": 1798624318,
+      "tags": [
+        "Customer Cluster Finance",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: git",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
     }
   ],
   "note": "Availability is not guaranteed; confirm each opening on its source page."
