@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2027-01-01T11:57:48.944571+00:00",
+  "updated_at": "2027-01-01T19:25:23.852441+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -21,28 +21,6 @@
       "experience": "Early career mentioned",
       "score": 70,
       "match_reason": "Relevant keywords: ci/cd, devops",
-      "missing_skills": "Confirm hands-on requirements and experience level",
-      "remote": true
-    },
-    {
-      "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
-      "company": "Timetoact Group",
-      "location": "Köln",
-      "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
-      "description": "Begleite unsere Kunden auf ihrem Weg in die Digitalisierung! Wofür wir dich suchen Millionen Menschen verlassen sich darauf, dass digitale Prozesse und der Datenaustausch zwischen Behörden zuverlässig und sicher funktionieren. Als Teil unseres Center of Excellence Software Quality Assurance & Test Management gestaltest du gemeinsam mit unseren Kunden die Qualitätssicherung geschäftskritischer IT-Systeme in der öffentlichen Verwaltung. Was du bei uns bewegst Du planst und realisierst risikobasierte Integrations-, System-, Regressions- und Abnahmetests, insbesondere für Datenaustausch- und Batchverfahren. Du analysierst Anforderungen hinsichtli",
-      "posted_at": 1798752755,
-      "tags": [
-        "Professional",
-        "Engineering",
-        "Remote",
-        "Kontakt Thomas",
-        "intern",
-        "Benefits Standard",
-        "FAQ Professional"
-      ],
-      "experience": "Early career mentioned",
-      "score": 70,
-      "match_reason": "Relevant keywords: git, testing",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
@@ -110,6 +88,22 @@
       "experience": "Check listing",
       "score": 48,
       "match_reason": "Relevant keywords: role-family match",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Senior QA Manager Automation & AI - Fully Remote",
+      "company": "SOFTGAMES",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/softgames/senior-qa-manager-automation-ai-fully-remote-berlin-42625",
+      "description": "We’re looking for a hands-on, AI-driven Senior QA Manager to transform QA across our mobile, web, and instant games portfolio. Your mission is to build an AI-first QA environment, developing and orchestrating AI agents, automating testing workflows, and continuously reducing manual effort while improving quality and release speed. You’ll own QA automation across multiple games and platforms, combining technical execution, smart prioritization, and a strong drive for efficiency. Qualified candidates are expected to complete an assignment. Candidates must be based in the European Union. Your Role: Drive AI-first QA: Introduce AI tools, agents, ",
+      "posted_at": 1798818698,
+      "tags": [
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 33,
+      "match_reason": "Relevant keywords: qa, testing",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
