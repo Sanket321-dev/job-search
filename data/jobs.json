@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-31T22:24:49.621926+00:00",
+  "updated_at": "2027-01-01T03:24:18.776227+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -21,6 +21,28 @@
       "experience": "Early career mentioned",
       "score": 70,
       "match_reason": "Relevant keywords: ci/cd, devops",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
+      "company": "Timetoact Group",
+      "location": "Köln",
+      "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
+      "description": "Begleite unsere Kunden auf ihrem Weg in die Digitalisierung! Wofür wir dich suchen Millionen Menschen verlassen sich darauf, dass digitale Prozesse und der Datenaustausch zwischen Behörden zuverlässig und sicher funktionieren. Als Teil unseres Center of Excellence Software Quality Assurance & Test Management gestaltest du gemeinsam mit unseren Kunden die Qualitätssicherung geschäftskritischer IT-Systeme in der öffentlichen Verwaltung. Was du bei uns bewegst Du planst und realisierst risikobasierte Integrations-, System-, Regressions- und Abnahmetests, insbesondere für Datenaustausch- und Batchverfahren. Du analysierst Anforderungen hinsichtli",
+      "posted_at": 1798752755,
+      "tags": [
+        "Professional",
+        "Engineering",
+        "Remote",
+        "Kontakt Thomas",
+        "intern",
+        "Benefits Standard",
+        "FAQ Professional"
+      ],
+      "experience": "Early career mentioned",
+      "score": 70,
+      "match_reason": "Relevant keywords: git, testing",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
     },
@@ -57,6 +79,39 @@
       "match_reason": "Relevant keywords: testing",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
+    },
+    {
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d). Projektstandort: Bonn Zeitraum: 8.Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, e",
+      "posted_at": 1798763514,
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 48,
+      "match_reason": "Relevant keywords: role-family match",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
+      "title": "Platform Engineering Lead [gn] – Data Intelligence Platform",
+      "company": "Actian",
+      "location": "UK - Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/actian/remote-platform-engineering-lead-gn-data-intelligence-platform-296329",
+      "description": "About Actian Actian is the company behind the Data Intelligence Platform — an enterprise solution that helps organisations discover, govern, and trust their data at scale. Our platform connects metadata, data lineage, data quality, and business context into a single knowledge graph, enabling enterprises to turn raw data into reliable decisions and providing the trusted data foundation required for enterprise AI. We operate globally, move fast, and build for the long term. The Opportunity We are looking for an experienced Director of Platform Engineering or Director of DevOps to establish and lead our newly formed Platform Engineering organisa",
+      "posted_at": 1798762173,
+      "tags": [
+        "Engineering"
+      ],
+      "experience": "Check listing",
+      "score": 28,
+      "match_reason": "Relevant keywords: devops",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": false
     }
   ],
   "note": "Availability is not guaranteed; confirm each opening on its source page."
