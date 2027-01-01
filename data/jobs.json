@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2027-01-01T03:24:18.776227+00:00",
+  "updated_at": "2027-01-01T11:57:48.944571+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -64,6 +64,22 @@
       "remote": true
     },
     {
+      "title": "IT-Systemadministrator (m/w/d) Reinert",
+      "company": "Ritter von Gral GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/ritter-von-gral-gmbh/remote-it-systemadministrator-reinert-cottbus-360074",
+      "description": "Server-Management : Installation, Konfiguration und Wartung von Windows- und Linux-Servern in einer virtualisierten Umgebung (VMware/Hyper-V) Netzwerkadministration : Verwaltung von LAN/WAN-Netzwerken, einschließlich Switches, Router und Firewalls; Überwachung der Netzwerkperformance und -sicherheit Backup & Recovery : Entwicklung von Notfallwiederherstellungsplänen Softwareverwaltung : Installation, Konfiguration und Aktualisierung von Unternehmenssoftware sowie Lizenzmanagement Monitoring : Einsatz von Monitoring-Lösungen (z.B. Nagios, Zabbix) zur Überwachung der Systemverfügbarkeit und Performance; proaktive Identifikation von Problemen Do",
+      "posted_at": 1798786329,
+      "tags": [
+        "Remote"
+      ],
+      "experience": "Check listing",
+      "score": 58,
+      "match_reason": "Relevant keywords: linux, nagios",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": true
+    },
+    {
       "title": "Software Test Engineer",
       "company": "SwissPeak Partners GmbH",
       "location": "Remote job",
@@ -98,18 +114,34 @@
       "remote": true
     },
     {
-      "title": "Platform Engineering Lead [gn] – Data Intelligence Platform",
-      "company": "Actian",
-      "location": "UK - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/actian/remote-platform-engineering-lead-gn-data-intelligence-platform-296329",
-      "description": "About Actian Actian is the company behind the Data Intelligence Platform — an enterprise solution that helps organisations discover, govern, and trust their data at scale. Our platform connects metadata, data lineage, data quality, and business context into a single knowledge graph, enabling enterprises to turn raw data into reliable decisions and providing the trusted data foundation required for enterprise AI. We operate globally, move fast, and build for the long term. The Opportunity We are looking for an experienced Director of Platform Engineering or Director of DevOps to establish and lead our newly formed Platform Engineering organisa",
-      "posted_at": 1798762173,
+      "title": "Senior/Staff Platform Engineer, Rust (d/f/m)",
+      "company": "Luminovo GmbH",
+      "location": "🇪🇺 Germany (remote)",
+      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-senior-staff-platform-engineer-rust-43908",
+      "description": "🤓 About Luminovo At Luminovo , we’re building the infrastructure that turns the electronics supply chain into something software can read and act on. Our customers use it to quote PCBAs faster, find cost savings and act on risks in their supply chain. We serve 300+ customers, from Europe’s largest EMS to category-leading OEMs, with around 100 Luminerds across Munich, Berlin, New York and Austin. We’re backed by Chalfen Ventures, Cherry Ventures and General Catalyst. With data centers and robotics driving demand for electronics, someone needs to manage that supply chain, and they’ll need good software to do it. ( Here’s why we care so much abo",
+      "posted_at": 1798796409,
       "tags": [
         "Engineering"
       ],
       "experience": "Check listing",
-      "score": 28,
-      "match_reason": "Relevant keywords: devops",
+      "score": 15,
+      "match_reason": "Relevant keywords: role-family match",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": false
+    },
+    {
+      "title": "Senior/Staff Platform Engineer, Rust | US Citizen (d/f/m)",
+      "company": "Luminovo GmbH",
+      "location": "🇪🇺 Germany (remote)",
+      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-senior-staff-platform-engineer-rust-us-citizen-366910",
+      "description": "🤓 About Luminovo At Luminovo , we’re building the infrastructure that turns the electronics supply chain into something software can read and act on. Our customers use it to quote PCBAs faster, find cost savings and act on risks in their supply chain. We serve 300+ customers, from Europe’s largest EMS to category-leading OEMs, with around 100 Luminerds across Munich, Berlin, New York and Austin. We’re backed by Chalfen Ventures, Cherry Ventures and General Catalyst. With data centers and robotics driving demand for electronics, someone needs to manage that supply chain, and they’ll need good software to do it. ( Here’s why we care so much abo",
+      "posted_at": 1798796409,
+      "tags": [
+        "Engineering"
+      ],
+      "experience": "Check listing",
+      "score": 15,
+      "match_reason": "Relevant keywords: role-family match",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": false
     }
