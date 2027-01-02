@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2027-01-02T00:58:41.340943+00:00",
+  "updated_at": "2027-01-02T07:31:22.709845+00:00",
   "sources": [
     "Adzuna skipped (API secrets not configured)",
     "Arbeitnow public API",
@@ -72,6 +72,22 @@
       "match_reason": "Relevant keywords: qa, testing",
       "missing_skills": "Confirm hands-on requirements and experience level",
       "remote": true
+    },
+    {
+      "title": "Compliance & Security Lead",
+      "company": "Triggerdev",
+      "location": "Remote or Hybrid UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/triggerdev/remote-compliance-security-lead-118625",
+      "description": "About Trigger.dev Trigger.dev is an open source platform used by developers to build production-grade AI agents. It's an SDK and the infrastructure to run agents reliably at scale, so teams can focus on the product instead of the plumbing. Our Cloud product is a managed service where we deploy our users' code and auto-scale from zero to millions of executions. With the rise of AI, being able to offload async tasks reliably is a key part of any developer's toolkit: We're building the infrastructure to make that a reality. About the position We're looking for our first Compliance & Security Lead to own security compliance and data protection at",
+      "posted_at": 1798861220,
+      "tags": [
+        "Operations"
+      ],
+      "experience": "Check listing",
+      "score": 23,
+      "match_reason": "Relevant keywords: role-family match",
+      "missing_skills": "Confirm hands-on requirements and experience level",
+      "remote": false
     },
     {
       "title": "Senior/Staff Platform Engineer, Rust (d/f/m)",
